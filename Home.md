@@ -1,5 +1,5 @@
 Welcome to the Gigya Wordpress GConnector wiki!
-<style>.note{border:1px solid lightgrey; background-color:yellow;}</style>
+
 This is a test. Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.
 
 # Overview
