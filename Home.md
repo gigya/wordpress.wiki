@@ -1,5 +1,5 @@
 Welcome to the Gigya Wordpress GConnector wiki!
-
+<style>.note{border:1px solid lightgrey; background-color:yellow;}</style>
 This is a test. Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.
 
 # Overview
@@ -39,6 +39,6 @@ The plugin requires some basic configuration. Some widgets need to be enabled be
 ## Adding the Gigya Widgets
 As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may Use Gigya's WordPress Shortcodes for embedding Gigya widgets in your site with greater degree of flexibility.  
   
-For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.  
+<span class='note'>For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.</span>  
   
 For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
