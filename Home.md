@@ -1,6 +1,6 @@
 Welcome to the Gigya Wordpress GConnector wiki!
 
-This is a test. Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.
+**This is a test. Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.**
 
 # Overview
 The Gigya Plugin for WordPress allows you to integrate Gigya's customer identity management platform throughout your WordPress site. With the Gigya plugin, you can easily build and maintain secure and scalable registration, authentication, profile management, data analytics and third-party integrations. Increase registrations and identify customers across devices, consolidate data into rich customer profiles, and provide better service, products and experiences by integrating data into marketing and service applications.
