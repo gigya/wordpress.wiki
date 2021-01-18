@@ -48,4 +48,4 @@ Note that there are two modules for WordPress
 * The core module  
 * The user deletion module.  
   
-If you are not using Gigya's user deletion module, you should **not **install it.  
+If you are not using Gigya's user deletion module, you should **not** install it.  
