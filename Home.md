@@ -23,5 +23,22 @@ An end-to-end user management system package. This platform offers a comprehensi
 ## Social Login
 The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
 
-# Administration & Configuration
+## Administration & Configuration
 All features and user interfaces are fully configurable, require little time to install and can be controlled from the WordPress dashboard.
+
+# Implementing the Gigya Plugin in Your Site
+Implementation of the Gigya plugin follows three stages:  
+  
+## Installing the Gigya Plugin for WordPress
+Installing Gigya's WordPress plugin is easy and does not require any programming skills.
+If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.  
+  
+## Gigya Plugin and Widget Configuration
+The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
+  
+## Adding the Gigya Widgets
+As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may Use Gigya's WordPress Shortcodes for embedding Gigya widgets in your site with greater degree of flexibility.  
+  
+For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.  
+  
+For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
