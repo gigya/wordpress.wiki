@@ -30,8 +30,8 @@ All features and user interfaces are fully configurable, require little time to 
 Implementation of the Gigya plugin follows three stages:  
   
 ## Installing the Gigya Plugin for WordPress
-Installing Gigya's WordPress plugin is easy and does not require any programming skills.
-If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.  
+Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
+<i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
   
 ## Gigya Plugin and Widget Configuration
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
@@ -39,6 +39,6 @@ The plugin requires some basic configuration. Some widgets need to be enabled be
 ## Adding the Gigya Widgets
 As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may Use Gigya's WordPress Shortcodes for embedding Gigya widgets in your site with greater degree of flexibility.  
   
-<i>For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.</i>  
+For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.   
   
 For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
