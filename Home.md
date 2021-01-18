@@ -42,3 +42,9 @@ As a final step, you may choose which widgets to add and where you want them in 
 For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.   
   
 For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
+
+# Installing the Gigya Plugin for WordPress
+Note that there are two modules for WordPress  
+* The core module  
+* The user deletion module.  
+If you are not using Gigya's user deletion module, you should **not **install it.  
