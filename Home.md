@@ -15,11 +15,13 @@ To view the version of your Gigya WordPress plugin, go to the WordPress Admin Pa
 View update details on the latest and earlier versions in our change log .
 
 # Main Features
-Customer Identity Management  
+## Customer Identity Management  
 The Gigya plugin provides two main customer identity management packages:
 
-Registration-as-a-Service (RaaS) – An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options see Customer Identity.
-Social Login – The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
+## Registration-as-a-Service (RaaS)
+An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options see Customer Identity.
+## Social Login
+The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
 
 # Administration & Configuration
 All features and user interfaces are fully configurable, require little time to install and can be controlled from the WordPress dashboard.
