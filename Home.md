@@ -179,19 +179,38 @@ If you choose to enable Gigya's social login without Gigya's registration-as-a-s
 |Avatar|Yes|Select Yes to map Gigya's User.photoURL field to WP's "Avatar" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
 |Biographical Info|Yes|Select Yes to map Gigya's User.bio field to WP's "Biographical Info" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
   
-Enabling Social Login activates the **Login widget**. You do not have to use the widget and can rely on existing WordPress links, which will open the standard WordPress login page with added social network options (see image). You can use the Login widget to customize the sign-in options within your site. See below for an explanation of how to add the Login widget.
-
-For more information on the Gigya Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method.
-
-  
 <i>Mapping Gigya User Fields to WordPress Fields – Gigya plugin supports pushing data from Gigya's User object fields into WordPress user fields. 
 You may select below which fields to map. As a consequence, when a user registers the data will be copied from the RaaS fields to the corresponding mapped WordPress fields. Learn more in Mapping Gigya User Fields to WordPress Fields.</i>
   
+Enabling Social Login activates the **Login widget**. You do not have to use the widget and can rely on existing WordPress links, which will open the standard WordPress login page with added social network options (see image). You can use the Login widget to customize the sign-in options within your site. See below for an explanation of how to add the Login widget.
+
+For more information on the Gigya Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method. 
+   
 <img src="https://developers.gigya.com/download/attachments/8557977/wordpress-socialogin-page.jpg?version=1&modificationDate=1431458786000&api=v2&effects=border-simple,blur-border" />  
   
 <i>The Gigya plugin uses version 2 of both the socialize.showLoginUI and the socialize.showAddConnectionsUI APIs.</i>
   
+### Mapping Gigya User Fields to WordPress Fields:
+Gigya plugin supports pushing data from Gigya User fields into WordPress user fields. You can configure which fields to map. As a consequence, when a user registers the data will be copied from the Gigya fields to the corresponding mapped WordPress fields. Currently we support, through the Admin panel, mapping to the following out-of-the-box WordPress fields:  
+* First Name
+* Last Name
+* Nickname
+* Avatar
+* Biographical Info  
   
+If you wish to mirror additional fields, such as custom-created fields, you can do so using the 'gigya_after_social_login ' hook. Learn more about Gigya hooks here.
+  
+### Registration-as-a-Service
+If you choose to implement Gigya's full Registration-as-a-Service package, the following settings are displayed.  
+  
+To implement RaaS, follow the instructions in the Using RaaS with WordPress page.  
+  
+<i>Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the Screen-Sets page in the Gigya console.  
+* If your Gigya RaaS was set up in the Gigya Console after 10/26/2015, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.  
+* If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
+See Default Screen-Sets for more information.  
+  
+
   
   
 
