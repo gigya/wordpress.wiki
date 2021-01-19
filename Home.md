@@ -95,9 +95,9 @@ MISSING IMAGE
 **Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.**  
   
 **When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:**  
-1. Backup your user database.  
-2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.  
-3. Install the new GConnector for Wordpress.  
+**1. Backup your user database.**  
+**2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.**  
+**3. Install the new GConnector for Wordpress.**  
   
 
 
