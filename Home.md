@@ -92,9 +92,9 @@ MISSING IMAGE
   
 **Gigya's GConnector for Wordpress =< version 5.2.x requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.**  
   
-Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.  
+**Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.**  
   
-When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:  
+**When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:**  
 1. Backup your user database.  
 2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.  
 3. Install the new GConnector for Wordpress.  
