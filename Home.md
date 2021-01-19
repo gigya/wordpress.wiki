@@ -63,7 +63,7 @@ Follow the installation steps below:
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
 * In your WordPress Administration Panel, click Plugins in the main menu.  
-* You should see your new plugin listed:  
+* You should see your new plugin listed:  <img src="https://developers.gigya.com/download/attachments/8557977/Activate_plugin.gif?version=1&modificationDate=1431458775000&api=v2&effects=border-simple,blur-border" />
 
 
 
