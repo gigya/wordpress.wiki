@@ -215,7 +215,7 @@ See Default Screen-Sets for more information.
 |-----|-------|-----------|
 |Connect without Login Behavior|Always Login|For users not logged into the site, this field determines login requirements for performing a Gigya social action (for example, sharing, reacting, or commenting). options include: **Always login** – before proceeding with the Gigya social action, users are first directed to site login; **Login existing user** – social actions are allowed with no requirement to log into the site, behind the scenes, the following happens when such users successfully access one or more social networks: Registered site users are automatically logged into the site & Other users are logged into the site as temporary users.|
 |Post Login Redirect|(No default)|You can choose the page to which your users will be redirected after logging in. To redirect to your blog's home page, enter `http://localhost/wordpress`. For your blog admin page, enter `http://localhost/wordpress/wp-admin/`.|
-<tr colspan=3>**Login/Registration Screen-Sets** – The screens used for new user registration and existing user login. For more information, see the Screen-sets tool and the Default Screen-Sets. Changes to these settings require prior definition of screen-sets.</tr>
+<td colspan=3>**Login/Registration Screen-Sets** – The screens used for new user registration and existing user login. For more information, see the Screen-sets tool and the Default Screen-Sets. Changes to these settings require prior definition of screen-sets.</td>
 |Web Screen-Set ID|Default-RegistrationLogin|Name of a web screen-set containing the screens used in managing user login.|
 
 
