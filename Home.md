@@ -121,9 +121,16 @@ The settings in this section define basic configurations of the Gigya integratio
   
 <img src="https://developers.gigya.com/download/attachments/8557977/wordpress984image.png?version=1&modificationDate=1595405704000&api=v2" />  
   
+| Field | Default | Description |
+| ----- | ------- | ----------- |
+|Gigya API Key | TBD | The API key for your site domain that was generated for you in the Gigya site (see Site Setup). This is copied by clicking the site API key in Gigya's Console. |
+|Gigya User Key | TBD | The Gigya application key or user key. For more information, see Signing Requests to SAP Customer Data Cloud. |
+|User Key secret / Private Key secret | N/A | Defines whether to use the secret associated with the userKey, or the private RSA Async key.|
+|Gigya Secret Key / Async Private Key | TBD | The Gigya application secret or user secret. For more information, see Signing Requests to SAP Customer Data Cloud. Be sure to enter the correct key as defined in the previous radio button selection. See Signing Requests to SAP Customer Data Cloud for more information.|
 
-
-
-
-
+  
+  
+  
+  
+  
 .
