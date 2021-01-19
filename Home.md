@@ -127,7 +127,7 @@ The settings in this section define basic configurations of the Gigya integratio
 |Gigya User Key | TBD | The Gigya application key or user key. For more information, see Signing Requests to SAP Customer Data Cloud. |
 |User Key secret / Private Key secret | N/A | Defines whether to use the secret associated with the userKey, or the private RSA Async key.|
 |Gigya Secret Key / Async Private Key | TBD | The Gigya application secret or user secret. For more information, see Signing Requests to SAP Customer Data Cloud. Be sure to enter the correct key as defined in the previous radio button selection. See Signing Requests to SAP Customer Data Cloud for more information.|
-|Data Center | US Data Center | The location of the data center associated with your Gigya account. Default is 'US', however if you are using a different one (e.g Europe) change it here. Options are:  
+|Data Center | US Data Center | The location of the data center associated with your Gigya account. Default is 'US', however if you are using a different one (e.g Europe) change it here. Options are  
 US Data Center – United states (default option)  
 EU Data Center – Europe  
 AU Data Center – Australia  
