@@ -139,9 +139,31 @@ Remember to click the "Save Changes" button before continuing.
 ## Additional Parameters (advanced)
 Most of the Gigya settings tabs include an Additional Parameters (advanced) box. These boxes enable you to specify configuration options beyond those available in the other fields for that tab.  
   
-Additional parameters must be entered in "JavaScript Object Notation" (JSON) format. The required format is `{"key1": "value1", "key2": "value2", ..., "keyN": "valueN"}` where "key" represents the name of the API method field and "value" is the value you are passing to it.  
+Additional parameters must be entered in "JavaScript Object Notation" (JSON) format. The required format is `{"key1":"value1","key2":"value2", ..., "keyN":"valueN"}` where "key" represents the name of the API method field and "value" is the value you are passing to it.  
   
-For example, the following use of JSON sets values for the Global Conf object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired" }`  
+For example, the following use of JSON sets values for the Global Conf object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired"}`  
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/Additional_Parameters.jpg?version=1&modificationDate=1431458776000&api=v2&effects=border-simple,blur-border" />  
+  
+* <i>The Additional Parameters in all sections override existing configurations and must be used carefully.</i>  
+* <i>The Additional Parameters   cannot include events. or hooks.</i>  
+  
+## User Management Settings
+The settings in this section configure the user registration and management (RaaS and Login) widgets.  
+  
+There are three basic options, and the settings displayed vary depending on the option you select:  
+* WordPress only – This (default) option disables Gigya's login and Gigya's user management. The Widgets remain available.
+* WordPress + Social Login – This option enables Gigya's social login, allowing users to login to your site using their social networks and enabling the Login widget. User management is handled by WordPress.
+* Registration-as-a-Service – This option enables both Gigya's social login and Gigya's user management, giving you extended data and control over your site users and enabling the RaaS widget.  
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/user_mng_settings.jpg?version=1&modificationDate=1431458784000&api=v2&effects=border-simple,blur-border" />  
+  
+## WordPress + Social Login
+If you choose to enable Gigya's social login without Gigya's registration-as-a-service, the the following User Management Settings are displayed:  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
+|Button Style|Standard|Specify how Social Login buttons are displayed. The default option is **Standard** and the other options are **Full Logos** or **Sign In With**.|
 
   
   
