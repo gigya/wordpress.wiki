@@ -63,7 +63,23 @@ Follow the installation steps below:
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
 * In your WordPress Administration Panel, click Plugins in the main menu.  
-* You should see your new plugin listed:  <img src="https://developers.gigya.com/download/attachments/8557977/Activate_plugin.gif?version=1&modificationDate=1431458775000&api=v2&effects=border-simple,blur-border" />
+* You should see your new plugin listed:  <img src="https://developers.gigya.com/download/attachments/8557977/Activate_plugin.gif?version=1&modificationDate=1431458775000&api=v2&effects=border-simple,blur-border" />  
+  
+<i>If you don't see Gigya's plugin listed try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
+  
+* Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
+* In the sidebar you should now see a "Gigya" item.  
+  
+## RaaS
+Implementing Gigya's Registration-as-a-Service (RaaS) requires additional preparation. See Using RaaS with WordPress for implementation instructions and other important information.  
+  
+## Roles and Permissions
+Access to the Gigya Secret Key is limited for security reasons. By default, the Secret Key can only be edited and viewed by network admins (in a multi-site installation) or admins (in a single-site installation). Any other users of the page, including site admins in a multi-site installation, cannot see or edit the Secret Key.  
+  
+If you edit WordPress permissions or create your own user roles (using one of the available third-party plugins), you may change these settings. The installation of the Gigya plugin adds two WordPress permissions to the system. You may grant them to any user role and assign that role to users as needed:  
+* **edit_gigya** – gives general access to Gigya plugin options
+* **edit_gigya_secret** – gives access to the Gigya Secret Key  
+  
 
 
 
