@@ -135,6 +135,13 @@ The settings in this section define basic configurations of the Gigya integratio
 |Enable Gigya debug log | No | Select to enable the Gigya Plugin debug log. When checked, the plugin logs all Gigya's requests and responses into Wordpress's logging system. Learn more about configuring the logging system in WordPress. |  
   
 Remember to click the "Save Changes" button before continuing.
+  
+## Additional Parameters (advanced)
+Most of the Gigya settings tabs include an Additional Parameters (advanced) box. These boxes enable you to specify configuration options beyond those available in the other fields for that tab.  
+  
+Additional parameters must be entered in "JavaScript Object Notation" (JSON) format. The required format is `{"key1": "value1", "key2": "value2", ..., "keyN": "valueN"}` where "key" represents the name of the API method field and "value" is the value you are passing to it.  
+  
+For example, the following use of JSON sets values for the Global Conf object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired" }`  
 
   
   
