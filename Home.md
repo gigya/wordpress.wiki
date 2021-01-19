@@ -207,7 +207,8 @@ To implement RaaS, follow the instructions in the Using RaaS with WordPress page
   
 <i>Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the Screen-Sets page in the Gigya console.  
 * If your Gigya RaaS was set up in the Gigya Console after 10/26/2015, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.  
-* If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
+* If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.  
+  
 See Default Screen-Sets for more information.  
   
 
