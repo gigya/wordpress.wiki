@@ -176,8 +176,6 @@ If you choose to enable Gigya's social login without Gigya's registration-as-a-s
 |First Name|Yes|Select Yes to map Gigya's User.firstName field to WP's "First Name" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
 |Last Name|Yes|Select Yes to map Gigya's User.lastName field to WP's "Last Name" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
 |Nickname|Yes|Select Yes to map Gigya's User.nickname field to WP's "Nickname" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|Select Yes to map Gigya's User.photoURL field to WP's "Avatar" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
-
-
 |Avatar|Yes|Select Yes to map Gigya's User.photoURL field to WP's "Avatar" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
 |Biographical Info|Yes|Select Yes to map Gigya's User.bio field to WP's "Biographical Info" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
   
