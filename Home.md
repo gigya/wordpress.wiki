@@ -164,10 +164,37 @@ If you choose to enable Gigya's social login without Gigya's registration-as-a-s
 |Field|Default|Description|
 |-----|-------|-----------|
 |Button Style|Standard|Specify how Social Login buttons are displayed. The default option is **Standard** and the other options are **Full Logos** or **Sign In With**.|
+|Connect Without Login Behavior (Deprecated)|Login existing user|Deprecated|
+|Width|210|Specify the display width of the login widget in pixels.|
+|Height|110|Specify the display height of the login widget in pixels.|
+|Post Login Redirect|(No default)|You can choose the page to which your users will be redirected after logging in. To redirect to your blog's home page, enter `http://localhost/wordpress`. For your blog admin page, enter `http://localhost/wordpress/wp-admin/`.|
+|Login Providers|N/A|A comma delimited list of providers that should be displayed on this plugin. Valid provider names include: `facebook, twitter, yahoo, messenger, googleplus, linkedin, aol, foursquare, i nstagram , renren, qq, sina, vkontakte, blogger, wordpress , paypal, amazon, netlog, orangefrance, mixi, odnoklassniki, spiceworks, livedoor, xing`. For example, if you would like this plugin to show only the icons of Facebook and Twitter, define: `facebook,twitter`.|
+|Show Terms Link|No|Select Yes to display a link to the Gigya terms of use agreement.|
+|Show Complete Registration Form|No|Select Yes if you have defined required fields in your site registration form. When checked a 'Complete Registration' form will pop up during user social registration, to let the user enter the missing required fields.|
+|Additional Parameters (advanced) LoginUI|(no default)|This box enables you to specify configuration options beyond those available in the fields above. For details, refer to the Additional Parameters (advanced) section. For the list of available configuration options, see the parameters table in the `socialize.showLoginUI` API page.|
+|Additional Parameters (advanced) AddConnectionsUI|(No default)|This box enables you to specify configuration options beyond those available in the fields above. For details, refer to the Additional Parameters (advanced) section. For the list of available configuration options, see the parameters table in the socialize.showAddConnectionsUI API page.|
+|First Name|Yes|Select Yes to map Gigya's User.firstName field to WP's "First Name" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
+|Last Name|Yes|Select Yes to map Gigya's User.lastName field to WP's "Last Name" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
+|Nickname|Yes|Select Yes to map Gigya's User.nickname field to WP's "Nickname" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|Select Yes to map Gigya's User.photoURL field to WP's "Avatar" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
+
+
+|Avatar|Yes|Select Yes to map Gigya's User.photoURL field to WP's "Avatar" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
+|Biographical Info|Yes|Select Yes to map Gigya's User.bio field to WP's "Biographical Info" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
+  
+Enabling Social Login activates the **Login widget**. You do not have to use the widget and can rely on existing WordPress links, which will open the standard WordPress login page with added social network options (see image). You can use the Login widget to customize the sign-in options within your site. See below for an explanation of how to add the Login widget.
+
+For more information on the Gigya Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method.
 
   
+<i>Mapping Gigya User Fields to WordPress Fields – Gigya plugin supports pushing data from Gigya's User object fields into WordPress user fields. 
+You may select below which fields to map. As a consequence, when a user registers the data will be copied from the RaaS fields to the corresponding mapped WordPress fields. Learn more in Mapping Gigya User Fields to WordPress Fields.</i>
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/wordpress-socialogin-page.jpg?version=1&modificationDate=1431458786000&api=v2&effects=border-simple,blur-border" />  
+  
+<i>The Gigya plugin uses version 2 of both the socialize.showLoginUI and the socialize.showAddConnectionsUI APIs.</i>
   
   
   
   
+
 .
