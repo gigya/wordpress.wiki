@@ -90,14 +90,14 @@ If you edit WordPress permissions or create your own user roles (using one of th
 Data sync between Gigya and Wordpress is based on Gigya's UID. This way, user information is independent of any input provided by the user (such as name or email), and passed consistently between systems, so as to provide a seamless integration and improve the users' experience. The UID field is created automatically in Wordpress when installing the GConnector. When configuring Gigya for CMS integrations, the email is always the login identifier (included in the loginID). Following is a flow that describes the logic:  
 MISSING IMAGE  
   
-**Gigya's GConnector for Wordpress =< version 5.2.x requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.  **
+Gigya's GConnector for Wordpress =< version 5.2.x requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.  
   
-**Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.  **
+Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.  
   
-**When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:  **
-**1. Backup your user database.  **
-**2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.  **
-**3. Install the new GConnector for Wordpress.**  
+When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:  
+1. Backup your user database.  
+2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.  
+3. Install the new GConnector for Wordpress.  
   
 
 
