@@ -56,14 +56,14 @@ If you are not using Gigya's user deletion module, you should **not** install it
 Follow the installation steps below:  
 
 * You must have an active Gigya/CDC account.
-Access the Gigya Site Settings page and follow the steps described in the Setup Wiki page. Make sure you enable status updates in Facebook by checking the Enable publishing user actions checkbox on the Permissions page (see Permissions for a detailed explanation).  
+* Access the Gigya Site Settings page and follow the steps described in the Setup Wiki page. Make sure you enable status updates in Facebook by checking the Enable publishing user actions checkbox on the Permissions page (see Permissions for a detailed explanation).  
   
 <i>For setting up the Gigya plugin for WordPress multi-site installations, see Using the Gigya Plugin in Multi-Site Installations.</i>  
 
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
-Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
-In your WordPress Administration Panel, click Plugins in the main menu.  
-You should see your new plugin listed:  
+* Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
+* In your WordPress Administration Panel, click Plugins in the main menu.  
+* You should see your new plugin listed:  
 
 
 
