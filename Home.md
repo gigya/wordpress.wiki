@@ -1,4 +1,4 @@
-Welcome to the Gigya Wordpress GConnector wiki!
+# **Wordpress GConnector for Giyga Integration**
 
 **This is a test. Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.**
 
