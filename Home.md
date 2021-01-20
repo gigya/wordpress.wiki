@@ -304,9 +304,126 @@ Following is an example hook that prettifies the registration date:
   }  
 ```  
   
-
-
-
+**Admin Login Roles** – Select below which roles should be permitted to login via standard WordPress login UI (in /wp-login.php ). Learn more in Admin Users, Roles & Permissions.  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
+|Check All|No|Select this checkbox to check all the boxes - meaning all the roles listed below will be allowed to login via standard WordPress login UI. If you create a new custom role after checking the "Check All", the new role will not be checked automatically after creation. You will need to check it manually (it will be listed below after refresh), or re-check the "Check All" again.|
+|Author|Yes|An out-of-the-box WordPress role. This role is selected by default, meaning Authors are allowed to login via standard WordPress login UI by default.|
+|Editor|Yes|An out-of-the-box WordPress role. This role is selected by default, meaning Contributors are allowed to login via standard WordPress login UI by default.|
+|Other custom roles|No|If you add custom roles in you site, these roles are listed below. The custom roles are not selected by default, i.e., not allowed to login via standard WordPress login UI by default.|  
+  
+Enabling Registration-as-a-Service enables the RaaS widget. You do not have to use this widget and can continue to rely on the standard WordPress login link, which will now open a Gigya login pop-up (see image) instead of the standard WordPress page.  
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/login.jpg?version=1&modificationDate=1431458781000&api=v2&effects=border-simple,blur-border" />  
+  
+You can use the RaaS widget to customize the location, size and title of the login link. See below for an explanation of how to add the RaaS widget .  
+  
+To access the WordPress dashboard after activating Gigya's RaaS enter `/wp-login.php?admin=true` after your site's URL, as in `http://<your-domain>/wp-login.php?admin=true`.  
+  
+## Session Management
+Installations that implement RaaS can set up session management between Gigya and WordPress.  
+  
+### Session Synchronization between the Platforms
+When the GConnector is configured, the WordPress user session mirrors the Gigya user session:  
+* When a user logs into Gigya in your site, they are also logged into WordPress.
+* When a user logs out from Gigya, they are also logged out from WordPress.  
+  
+### Session Expiration
+Before you configure the session, we highly recommend that you familiarize yourself with Gigya's Session Management documentation.  
+  
+To configure the length of the users' sessions:  
+1. In the connector configuration menu, select Session Management. 
+<img src="https://developers.gigya.com/download/attachments/8557977/SessionManagement.png?version=1&modificationDate=1516014742000&api=v2" />  
+  
+2. Choose the sessionType:  
+<img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-15%2013%3A13%3A55.png?version=1&modificationDate=1516014836000&api=v2" />  
+* Sliding: correlates to setting the sessionExpiration parameter to -1. Define the session duration in the next field.   
+* Fixed: The duration of the session equals to the defined session duration. Once that time has passed, the user is logged out.  
+* Valid forever: correlates to setting the sessionExpiration parameter to -2.  
+Until browser closes: correlates to setting the sessionExpiration parameter to 0.  
+  
+3. If you defined a fix or a sliding duration, specify the Duration (in seconds).  
+4. Save changes.  
+  
+<i>Gigya recommends using dynamic sessions whenever inside an SSO group. For additional information, see Managing Session Expiration.  
+  
+To enable single-logout for a site group, see GConnector Single Logout In SSO Groups.</i>  
+  
+## Share Settings
+  
+**Share is deprecated as of January 31st, 2021 and will no longer function. If you are currently using any settings here, you should remove them from your implementation prior to January 31st, 2021.**  
+  
+## Comments Settings (or Rating & Reviews)  
+  
+**Comments are deprecated as of January 31st, 2021 and will no longer function. If you are currently using any settings here, you should remove them from your implementation prior to January 31st, 2021.**  
+  
+## Reactions Settings
+  
+**Reactions are deprecated as of January 31st, 2021 and will no longer function. If you are currently using any settings here, you should remove them from your implementation prior to January 31st, 2021.**  
+  
+## Gamification Settings
+  
+**Gamification/Loyalty is deprecated as of January 31st, 2021 and will no longer function. If you are currently using any settings here, you should remove them from your implementation prior to January 31st, 2021.**  
+  
+## User Deletion
+  
+When users are deleted from the Gigya database, that information should be synced to WordPress, to ensure users are deleted there as well. This process is done using IdentitySync, Gigya's ETL solution, as follows:  
+1. IdentitySync retrieves user deletion events from Gigya's Audit Log.  
+2. These events are stored in an Amazon S3 bucket in a CSV file that contains a list of the UIDs of the deleted users.  
+3. The CSV file is uploaded into WordPress using the user deletion module.  
+4. The module deletes users from WordPress, or marks users as "Gigya deleted", meaning the users still exist and function like regular users, leaving it up to the site admin to decide how to handle them. In addition, a hook is fired, which can be used for inserting custom code to handle the user deletion.  
+5. An email is sent, specifying the number of users deleted successfully (or marked as deleted), or the ones for which deletion failed.
+This guide assumes you have already set up an Amazon S3 bucket and have the credentials prepared, and have configured access to IdentitySync.  
+  
+<i>The user deletion functionality is enabled in a separately installed module. For more information, see above.</i>  
+  
+To configure user deletion:
+  
+A. Create a Data Flow in IdentitySync  
+ 1. Open IdentitySync Data Flows in Gigya's Console.  
+ 2. In the dashboard, click Create Data Flow.  
+ 3. In the Create Data Flow window, select any value for the "Integration" and "Data Flow" drop-downs.  
+ 4. Click Continue. As a result, the IdentitySync Studio screen opens in the dashboard.  
+ 5. Click the Source tab.  
+ 6. Copy the following code and paste it instead of the existing data flow:  
+```
+  "name" : "Export deleted users from Gigya to S3",
+      "description" : "account > rename > dsv > gzip > sftp",
+      "steps" : [{
+              "id" : "account",
+              "type" : "datasource.read.gigya.audit",
+              "params" : {
+                  "select" : "UID",
+                  "where" : "endpoint = 'accounts.deleteAccount'"
+              },
+              "next" : ["dsv"]
+          }, {
+              "id" : "dsv",
+              "type" : "file.format.dsv",
+              "params" : {
+                  "fileName" : "GIGYA_DELETED_USERS_${now}.csv",
+                  "columnSeparator" : ",",
+                  "quoteFields" : true
+              },
+              "next" : ["s3"]
+          }, {
+              "id" : "s3",
+              "type" : "datasource.write.amazon.s3",
+              "params" : {
+                  "bucketName" : "",
+                  "accessKey" : "",
+                  "secretKey" : "",
+                  "objectKeyPrefix" : ""
+              }
+          }
+      ]
+  }
+```  
+  
+7. Add the relevant Amazon credentials (bucket name, access key, secrey key, object key prefix). For more information, see the Component Repository.  
+8. Save the dataflow and schedule the times at which to run it. You should also test the flow. For more information, see IdentitySync.  
+  
 
 
 
