@@ -214,9 +214,100 @@ See Default Screen-Sets for more information.
 |Field|Default|Description|
 |-----|-------|-----------|
 |Connect without Login Behavior|Always Login|For users not logged into the site, this field determines login requirements for performing a Gigya social action (for example, sharing, reacting, or commenting). options include: **Always login** – before proceeding with the Gigya social action, users are first directed to site login; **Login existing user** – social actions are allowed with no requirement to log into the site, behind the scenes, the following happens when such users successfully access one or more social networks: Registered site users are automatically logged into the site & Other users are logged into the site as temporary users.|
-|Post Login Redirect|(No default)|You can choose the page to which your users will be redirected after logging in. To redirect to your blog's home page, enter `http://localhost/wordpress`. For your blog admin page, enter `http://localhost/wordpress/wp-admin/`.|
-| colspan=3 **Login/Registration Screen-Sets** – The screens used for new user registration and existing user login. For more information, see the Screen-sets tool and the Default Screen-Sets. Changes to these settings require prior definition of screen-sets.|
+|Post Login Redirect|(No default)|You can choose the page to which your users will be redirected after logging in. To redirect to your blog's home page, enter `http://localhost/wordpress`. For your blog admin page, enter `http://localhost/wordpress/wp-admin/`.|  
+  
+**Login/Registration Screen-Sets** – The screens used for new user registration and existing user login. For more information, see the Screen-sets tool and the Default Screen-Sets. Changes to these settings require prior definition of screen-sets.  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
 |Web Screen-Set ID|Default-RegistrationLogin|Name of a web screen-set containing the screens used in managing user login.|
+|Mobile Screen Set ID|DefaultMobile-RegistrationLogin|Name of a mobile screen-set containing the screens used in managing user login.|
+|Login Screen ID|gigya-login-screen|Name of the initial user login screen. This is a screen defined in the web and mobile screen-sets (with the same name in both). The default screen-set uses the same screens with different CSS.|
+|Register Screen ID|gigya-register-screen|Name of the new user registration screen. This is a screen defined in the web and mobile screen-sets (with the same name in both). The default screen-set uses the same screens with different CSS.|  
+  
+**Profile Screen-Sets** – The screens used for entering and updating user profile information.  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
+|Web Screen Set ID|Default-ProfileUpdate|Name of a web screen-set containing the screens used in entering user profile details.|
+|Mobile Screen Set ID|DefaultMobile-ProfileUpdate|Name of a mobile screen-set containing the screens used in entering user profile details.|  
+  
+**Override Wordpress Link**  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
+|Override Wordpress Link|Yes|Selecting Yes overrides the Wordpress Login, Registration and Edit Profile links, redirecting the user to the relevant Gigya RaaS screens instead of WordPress pages. You can find these links in WordPress's "Meta" widget, which can be found in the default store.|  
+  
+**DIV IDs** – The HTML DIV IDs in which the screen-sets should be embedded.  
+  
+|Field|Default|Description|
+|-----|-------|-----------|
+|Login|loginform|Within the WordPress login page.|
+|Register|registerform|Within the WordPress registration page.|
+|Profile|profile-page|Within the WordPress user profile page.|  
+  
+### Mapping Gigya User Fields to WordPress Fields
+
+The connector supports saving data from Gigya  fields to WordPress fields. The following Gigya fields are mapped by default:  
+* profile.email
+* profile.firstName
+* profile.lastName  
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-7%2015%3A11%3A45.png?version=1&modificationDate=1515330707000&api=v2" />  
+  
+To add field mapping definitions of your own, paste a JSON-like text into the Full field mapping box, according to the following format:  
+  
+|Parameter Name|Description|
+|--------------|-----------|
+|cmsName|Name of WordPress field (case sensitive). When mapping a Gigya user field to a WordPress custom field, you need to indicate that this is a custom field, by adding the prefix `custom_` to the cmsName, e.g. `custom_vipCustomer`.|
+|gigyaName|Name of Gigya field (case sensitive).|  
+  
+Example:  
+```
+  [  
+    {  
+      "cmsName": "prefix",  
+      "gigyaName": "profile.nickname"  
+    },  
+    {  
+      "cmsName": "middlename",  
+      "gigyaName": "data.middle_name"  
+    }  
+  ]  
+```  
+  
+## Field Mapping UI
+You can also add field mapping via the UI:  
+  
+<img src="https://developers.gigya.com/download/attachments/8557977/iswqwwmage.png?version=1&modificationDate=1568887933000&api=v2" />  
+  
+### Using Hooks for Advanced Field Mapping
+Before a field value from Gigya is saved to WordPress it can be modified by using a custom event. This allows you to customize your field mapping even further and to deal with complex object fields and/or fields that require reformatting.  
+  
+<img src="https://developers.gigya.com/download/attachments/23102508/field_mapping_diagram.png?version=1&modificationDate=1468761615000&api=v2" />  
+  
+The name of the hook is `gigya_pre_field_mapping`. It is possible to modify the input array in any way, but an array with an identical structure must be returned.  
+  
+Supported parameters:  
+* **gig_user** : The user object stored in Gigya
+* **wp_user** : The user object stored in WordPress  
+  
+Following is an example hook that prettifies the registration date:  
+  
+```
+  add_filter( 'gigya_pre_field_mapping', 'gigyaPreFieldMapping', 10, 2 );  
+  function gigyaPreFieldMapping( $gig_user, $wp_user ) {  
+    $registered = new DateTime($gig_user['registered']);  
+    $gig_user['registered'] = $registered->format('F j, Y');  
+  
+    return $gig_user;
+  }  
+```  
+  
+
+
+
+
 
 
   
