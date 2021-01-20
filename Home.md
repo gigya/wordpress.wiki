@@ -380,7 +380,7 @@ This guide assumes you have already set up an Amazon S3 bucket and have the cred
   
 To configure user deletion:
   
-A. Create a Data Flow in IdentitySync  
+**A. Create a Data Flow in IdentitySync**  
  1. Open IdentitySync Data Flows in Gigya's Console.  
  2. In the dashboard, click Create Data Flow.  
  3. In the Create Data Flow window, select any value for the "Integration" and "Data Flow" drop-downs.  
@@ -424,7 +424,7 @@ A. Create a Data Flow in IdentitySync
 7. Add the relevant Amazon credentials (bucket name, access key, secrey key, object key prefix). For more information, see the Component Repository.  
 8. Save the dataflow and schedule the times at which to run it. You should also test the flow. For more information, see IdentitySync.  
   
-B. Install the User Deletion Plugin  
+**B. Install the User Deletion Plugin**  
   
 Gigya's user deletion plugin is separate from the main Gigya plugin. The plugin uses Amazon PHP SDK version 3.  
   
@@ -435,7 +435,7 @@ Install it like you would the regular plugin:
    3a. In your WordPress Administration Panel, click Plugins in the main menu.  
    3b. Click Activate below the "Gigya User Deletion Settings" plugin.  
   
-C. Schedule the Deletion Task  
+**C. Schedule the Deletion Task**  
   
 The WordPress cron job is considered unreliable, and depends on site traffic to work properly. Therefore, we recommend setting up a scheduling job in the operating system, and not relying on WP-cron.  
   
@@ -446,7 +446,7 @@ If you are using the operating system scheduler, the command should reference yo
   
 Note that the scheduler that is part of the user deletion configurations uses the WordPress cron. If you do use that configuration, you should set up the cron job on WordPress.  
   
-D. Configure the User Deletion Module  
+**D. Configure the User Deletion Module**  
   1. Open the user deletion settings.  
   <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2014%3A13%3A17.png?version=1&modificationDate=1517746398000&api=v2" />  
   
@@ -457,17 +457,143 @@ D. Configure the User Deletion Module
   6. Save changes.  
   <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2015%3A50%3A20.png?version=1&modificationDate=1517752222000&api=v2" />  
   
-end
-
-
+### Handling Deletion Notification
+When users are tagged as deleted, an indication is added to the usermeta table in WordPress:  
+* meta_key = is_deleted, meta_value = 1  
+* meta_key = deleted_date, meta_value = [unix timestamp]  
+  
+The user deletion module includes hooks for adding custom code to handle user deletion. This is required especially in the case of tagging deleted users, where the user has been deleted from Gigya, but you do not wish to delete them automatically from the WordPress database. The hooks are:  
+* **gigya_pre_delete_user**: fired before user deletion, allows you to make certain checks so as to decide how to handle the user.
+* **gigya_on_tag_user_deletion**: fired when a user is successfully tagged as deleted in the Gigya database.  
+  
+The following sample demonstrates using the gigya_pre_delete_user hook to check whether the user has made any purchase in WooCommerce, and only if they haven't, proceeds to delete the user:  
+  
+```
+  add_filter( 'gigya_pre_delete_user', array($this, 'delete_if_no_orders'), 10, 2 );
+  function delete_if_no_orders( $wp_uid ) {
+  return ( count( get_posts( array(
+         'numberposts' => -1,
+         'meta_key'    => '_customer_user',
+         'meta_value'  => $wp_uid,
+         'post_type'   => 'shop_order',
+         'post_status' => 'wc-completed'
+     ) ) ) === 0 );
+  }
+```  
+  
+The following sample demonstrates using the gigya_on_tag_user_deletion to add a '_deleted' suffix after the user's UID:  
+  
+```
+  add_action( 'gigya_on_tag_user_deletion', 'delete_user_hook', 10, 2 );
+  function delete_user_hook( $wp_uid ) {
+    global $wpdb;
+    if ( $wp_user = get_user_by( 'id', $wp_uid ) )
+      $wpdb->update( $wpdb->users, array( 'user_login' => $wp_user->get( 'user_login' ) . '_deleted' ), array( 'ID' => $wp_uid ) );
+  }
+```  
+  
+# Adding the Gigya Widgets to Your Site
+Gigya provides the following widgets for your site:  
+* RaaS or Login (depending on the choice made in the User Management Settings).
+* Comments - DEPRECATED  
+* Gamification - DEPRECATED  
+* Reactions - DEPRECATED  
+* Share - DEPRECATED  
+  
+Important Notes:  
+* Before adding Gigya widgets, you must Install the Gigya Plugin for WordPress and configure the plugin (you must at least specify User Management Settings).  
+* Some widgets must be se tup and enabled in the Gigya plugin settings before they can be used.  
+* Some widgets require Customer Identity.  
+  
+To add a widget:  
+* Select Appearance and then click on Widgets. Users who choose RaaS (Registration-as-a-Service) in the User Management Settings will see a Gigya RaaS widget, users who choose Social Login will see a Gigya Login widget.  
+<img src="https://developers.gigya.com/download/attachments/8557977/widgets.jpg?version=1&modificationDate=1431458785000&api=v2&effects=border-simple,blur-border" />  
+* Click on the Widget you want to add:Gigya comments, Gigya Gamification, Gigya Reactions or Gigya Share.  
+* Select a location: Primary sidebar, Content sidebar or Footer widget area and then click the "Add Widget" button.  
+<img src="https://developers.gigya.com/download/thumbnails/8557977/widget-location.jpg?version=1&modificationDate=1431458784000&api=v2&effects=border-simple,blur-border" />  
+A box will appear for entry of options specific to this widget (the example below shows the comments widget). Options available by widget:
+* Comments – DEPRECATED.  
+* Gamification – DEPRECATED.  
+* Login – A title for the WordPress display, select Override to change the width and height of the widget.  
+* RaaS – A title for the WordPress display, select Override to change the width and height of the widget.  
+* Reactions – DEPRECATED.  
+* Share – DEPRECATED.  
+<img src="https://developers.gigya.com/download/attachments/8557977/Comments-widget-example.jpg?version=1&modificationDate=1431458779000&api=v2&effects=border-simple,blur-border" />  
+  
+# Using Gigya's WordPress Shortcodes
+The Gigya plugin provides a set of shortcodes as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites. Note that before embedding Gigya shortcodes, you must Install the Gigya WordPress plugin. After the installation configuration is required: you must at least specify User Management Settings and make sure the relevant features are enabled.  
+  
+Gigya provides the following shortcodes for your site:  
+* [gigya-social-login] – shows the Social Login widget.  
+* [gigya-raas-login] – shows a RaaS login/registration widget. The widget shows two links, each pops-up the corresponding RaaS's Login/Registration screens.  
+<img src="https://developers.gigya.com/download/attachments/8557977/WP-RaaS-widget-loggedout.png?version=1&modificationDate=1431458788000&api=v2&effects=border-simple,blur-border" />  
+  When the user is logged-in the widget disappears. This shortcode doesn't accept parameters, you may customize it through CSS.  
+* [gigya-raas-profile] – shows a RaaS profile widget. The widget shows the user's avatar and name, and a "LogOut" link for logging out. The name is a link, clicking it pop-up RaaS's Update Profile screen-set.  
+<img src="https://developers.gigya.com/download/attachments/8557977/WP-RaaS-widget-loggedin.png?version=1&modificationDate=1431458787000&api=v2&effects=border-simple,blur-border" />  
+  When the user is logged-out the widget disappears. This shortcode doesn't accept parameters, you may customize it through CSS.  
+* [gigya-share-bar] – DEPRECATED.  
+* [gigya-comments] – DEPRECATED.  
+* [gigya-reactions] – DEPRECATED.  
+* [gigya-gm-achievements] – DEPRECATED.  
+* [gigya-gm-challenge-status] – DEPRECATED.  
+* [gigya-gm-leaderboard] – DEPRECATED.  
+* [gigya-gm-user-status] – DEPRECATED.  
+  
+# Configuration and Parameters
+All admin configuration options apply to the shortcodes. Note that if a plugin is disabled in the admin configuration, it will disable the shortcode as well.  
+  
+The shortcodes accept parameters. If you pass shortcodes parameters, they would override the admin configuration. The parameters that the shortcodes accept are the corresponding Gigya plugin parameters. However, due to WordPress limitation, the parameter names are slightly changed: instead of camel case the parameters should be written with all lower case letters and underscores between words.  
+  
+For example: **[gigya-social-login]** shortcode accepts the socialize.showLoginUI parameters, e.g. buttonsStyle, facebookExtraPermissions, width. We'll change the parameters names to: buttons_style, facebook_extra_permissions, width, and pass them as the shortcode attributes:  
+```
+  [gigya-social-login buttons_style="full_logo" facebook_extra_permissions="user_likes" width=100]
+  // Buttons_style="full_logo" and width=100 override your corresponding WordPress + Social Login configuration.
+```  
+  
+<i>Some of the Gigya features require setup and enabling in the Gigya Plugin Configuration before they can be used.</i>  
+  
+# Using the Gigya Plugin in Multi-Site Installations
+Of the various multi-site configurations offered by WordPress, the following are supported for integration with Gigya:  
+  
+### (A) All sites share the same base domain:  
+  
+This includes both configurations where sites reside in separate sub-domains and configurations where the sites are kept in sub-directories. In both cases, there is only one site to set up with Gigya, and therefore a single Gigya API key and a single user database.  
+  
+To set up this configuration:  
+1. In the Gigya console, set up your master site.  
+2. If you are using sub-domains for your sub-sites, define them as Trusted URLs using wildcards (see Trusted URLs).  
+3. In the WordPress dashboard of your master site, install the Gigya plugin as described above.  
+  
+### (B) Each site has a separate domain:
+  
+This configuration is possible if you use one of the available third-party plugins for WordPress that map your sub-domains to different base domains. The sites will share a single user database.  
+  
+To set up this configuration:  
+1. In the Gigya console, set up each site separately, so that each site gets its own Gigya API key.  
+2. Define the sites as a site group, with the base domain as the master site, and connect the sites via Gigya's Single Sign-On feature. Please contact your Gigya Customer Data Cloud Implementation Consultant to configure Site Group and SSO for you.  
+3. In the WordPress dashboard of your master site, install the Gigya plugin as described above.  
+4. Enable the Gigya plugin in all your individual sites using Network Enablement.  
+5. In each site's WordPress dashboard, change the Gigya API key to the key of the specific site. You may change other settings, such as language, if required for your installation.  
+  
+In this configuration, deleting a user from one of the sub-sites does not remove that user from the shared database. The user is simply disconnected from the specific sub-site. To remove a user from the database, delete the user from the network panel.  
+  
+Note also that when adding a new sub-site, the Gigya plugin settings are copied from the master site into the sub-site, but you have to save the plugin settings once in order to activate them.  
+  
+In both of these configurations, the user database is shared between sites in the multi-site installation. If you want to use one of the available WordPress plugins to help you keep separate user lists for your sites, be advised that this capability has not been tested for use with Gigya, and the users may not be synchronized perfectly with the Gigya database.  
+  
+# Troubleshooting
+## General
+* The server clock must be set to GMT+0, otherwise errors and unexpected behaviors may occur. We recommend using NTP daemon to ensure that the server time is accurate.  
+* Gigya screen-sets must entirely replace any login, registration, etc., screen provided by the CMS. The CMS registration, login and edit profile screens should not be rendered at all. Otherwise, the Gigya screen is placed inside the CMS screen and both will behave unexpectedly.   
+* After changing the value of the application key, you must re-enter the application secret.  
   
   
-
-.
-<table>
-<tr><td>testone</td><td>testtwo</td><td>testthree</td></tr>
-<tr><td>testone</td><td>testtwo</td><td>testthree</td></tr>
-<tr><td colspan=3>testone</td></tr>
-<tr><td>testone</td><td>testtwo</td><td>testthree</td></tr>
-<tr><td>testone</td><td>testtwo</td><td>testthree</td></tr>
-</table>
+  
+  
+  
+  
+  
+  
+  
+  
+End Of File
