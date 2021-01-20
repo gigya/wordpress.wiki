@@ -424,7 +424,40 @@ A. Create a Data Flow in IdentitySync
 7. Add the relevant Amazon credentials (bucket name, access key, secrey key, object key prefix). For more information, see the Component Repository.  
 8. Save the dataflow and schedule the times at which to run it. You should also test the flow. For more information, see IdentitySync.  
   
-
+B. Install the User Deletion Plugin  
+  
+Gigya's user deletion plugin is separate from the main Gigya plugin. The plugin uses Amazon PHP SDK version 3.  
+  
+Install it like you would the regular plugin:  
+  1. Download the plugin from the WordPress marketplace.  
+  2. Unzip the contents in the wp-content/plugins directory.  
+  3. Activate the plugin in WordPress:  
+   3a. In your WordPress Administration Panel, click Plugins in the main menu.  
+   3b. Click Activate below the "Gigya User Deletion Settings" plugin.  
+  
+C. Schedule the Deletion Task  
+  
+The WordPress cron job is considered unreliable, and depends on site traffic to work properly. Therefore, we recommend setting up a scheduling job in the operating system, and not relying on WP-cron.  
+  
+If you are using the operating system scheduler, the command should reference your site domain, followed by /wp-cron.php?doing_wp_cron. For example, if setting up the cron in Linux, to run the deletion job every 5 minutes, you can use:  
+```
+  */5 * * * * wget -q -O - https://your-domain.com/wp-cron.php?doing_wp_cron
+```  
+  
+Note that the scheduler that is part of the user deletion configurations uses the WordPress cron. If you do use that configuration, you should set up the cron job on WordPress.  
+  
+D. Configure the User Deletion Module  
+  1. Open the user deletion settings.  
+  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2014%3A13%3A17.png?version=1&modificationDate=1517746398000&api=v2" />  
+  
+  2. Select the action: whether to delete the users from the WordPress database (Full user deletion), or to flag them as having been deleted from the Gigya database (Tag deleted user). Note that the module includes two hooks, one for each 'deletion' type. For an explanation of the hooks, see below.  
+  3. If you are using the WordPress cron job, set the frequency (in seconds) for running the job. This setting will work only if the WordPress cron is enabled (i.e. DISABLE_WP_CRON is not set to true in wp-config.php) (see Schedule the Deletion Task above).  
+  4. Add the email address(es) to which a notification should be sent upon successful or failed completion of the deletion job.  
+  5. Add the details of the Amazon S3 settings: Access key, Secret key, Server/region, Bucket name, Object key prefix.  
+  6. Save changes.  
+  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2015%3A50%3A20.png?version=1&modificationDate=1517752222000&api=v2" />  
+  
+end
 
 
   
