@@ -508,10 +508,12 @@ Important Notes:
 To add a widget:  
 * Select Appearance and then click on Widgets. Users who choose RaaS (Registration-as-a-Service) in the User Management Settings will see a Gigya RaaS widget, users who choose Social Login will see a Gigya Login widget.  
 <img src="https://developers.gigya.com/download/attachments/8557977/widgets.jpg?version=1&modificationDate=1431458785000&api=v2&effects=border-simple,blur-border" />  
-* Click on the Widget you want to add:Gigya comments, Gigya Gamification, Gigya Reactions or Gigya Share.  
-* Select a location: Primary sidebar, Content sidebar or Footer widget area and then click the "Add Widget" button.  
+* Click on the Widget you want to add: Gigya comments, Gigya Gamification, Gigya Reactions or Gigya Share.  
+* Select a location: Primary sidebar, Content sidebar, or Footer widget area and then click the "Add Widget" button.  
+    
 <img src="https://developers.gigya.com/download/thumbnails/8557977/widget-location.jpg?version=1&modificationDate=1431458784000&api=v2&effects=border-simple,blur-border" />  
-A box will appear for entry of options specific to this widget (the example below shows the comments widget). Options available by widget:
+  
+A box will appear for entry of options specific to this widget (the example below shows the comments widget). Options available by widget:  
 * Comments – DEPRECATED.  
 * Gamification – DEPRECATED.  
 * Login – A title for the WordPress display, select Override to change the width and height of the widget.  
