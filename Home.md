@@ -337,7 +337,9 @@ To configure the length of the users' sessions:
 <img src="https://developers.gigya.com/download/attachments/8557977/SessionManagement.png?version=1&modificationDate=1516014742000&api=v2" />  
   
 2. Choose the sessionType:  
-<img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-15%2013%3A13%3A55.png?version=1&modificationDate=1516014836000&api=v2" />  
+  
+  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-15%2013%3A13%3A55.png?version=1&modificationDate=1516014836000&api=v2" />  
+  
 * Sliding: correlates to setting the sessionExpiration parameter to -1. Define the session duration in the next field.   
 * Fixed: The duration of the session equals to the defined session duration. Once that time has passed, the user is logged out.  
 * Valid forever: correlates to setting the sessionExpiration parameter to -2.  
