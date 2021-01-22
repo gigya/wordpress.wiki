@@ -106,10 +106,10 @@ Under **Gigya** you will find the following tabs which configure global Gigya se
 
 1. Global Settings: Global Settings are general settings affecting all the widgets.  
 2. User Management Settings: Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
-3. Share Settings: Enable and configure the Gigya Share widget.  
-4. Comments Settings (or Rating & Reviews): Enable and configure the Comments widget or the Rating & Reviews widget.  
-5. Reactions Settings: Enable and configure the Reactions widget.  
-6. Gamification Settings: Enable and configure the Gamification widget.  
+3. Share Settings: Enable and configure the Gigya Share widget - **DEPRECATED**.  
+4. Comments Settings (or Rating & Reviews): Enable and configure the Comments widget or the Rating & Reviews widget - **DEPRECATED**.  
+5. Reactions Settings: Enable and configure the Reactions widget - **DEPRECATED**.  
+6. Gamification Settings: Enable and configure the Gamification widget - **DEPRECATED**.  
   
 Widgets are added from the **Appearance** option in the **WordPress Admin Panel**. Additional options such as the widget's title in your site are set when adding the widget. For instructions on adding widgets see Attaching Gigya's WordPress Widgets.
   
@@ -518,6 +518,7 @@ A box will appear for entry of options specific to this widget (the example belo
 * RaaS – A title for the WordPress display, select Override to change the width and height of the widget.  
 * Reactions – DEPRECATED.  
 * Share – DEPRECATED.  
+  
 <img src="https://developers.gigya.com/download/attachments/8557977/Comments-widget-example.jpg?version=1&modificationDate=1431458779000&api=v2&effects=border-simple,blur-border" />  
   
 # Using Gigya's WordPress Shortcodes
