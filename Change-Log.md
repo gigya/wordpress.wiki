@@ -1,5 +1,3 @@
-# Change Log
-  
 # Description
 This page outlines the changes in new releases of the Gigya WordPress GConnector.  
   
