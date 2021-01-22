@@ -1,6 +1,7 @@
 # **Wordpress GConnector for Giyga Integration**
 
 **This is a work-in-progress.  
+  
 Please use documentation located at https://developers.gigya.com/display/GD/WordPress until this message is no longer present.**
 
 # Overview
