@@ -1,7 +1,4 @@
 # Contents
-* [Home][home]
-* [Change Log][changelog]
-* [Overview][overview]
 * [wordpress gconnector for giyga integration][wordpress-gconnector-for-giyga-integration]
 * [overview][overview]
 * [version and compatibility][version-and-compatibility]
@@ -96,7 +93,3 @@
 [b-each-site-has-a-separate-domain]:https://github.com/gigya/wordpress/wiki#b-each-site-has-a-separate-domain
 [troubleshooting]:https://github.com/gigya/wordpress/wiki#troubleshooting
 [general]:https://github.com/gigya/wordpress/wiki#general 
-
-[home]: https://github.com/gigya/wordpress/wiki/Home
-[changelog]: https://github.com/gigya/wordpress/wiki/Change-Log
-[overview]:https://github.com/gigya/wordpress/wiki#overview
