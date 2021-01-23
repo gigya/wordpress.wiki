@@ -44,9 +44,8 @@
 * [B  Each  Site  Has  A  Separate  Domain][b-each-site-has-a-separate-domain]
 * [Troubleshooting][troubleshooting]
 * [General][general]
-* [Contents][contents]
-
-
+   
+   
 [wordpress-gconnector-for-giyga-integration]:https://github.com/gigya/wordpress/wiki#wordpress-gconnector-for-giyga-integration
 [overview]:https://github.com/gigya/wordpress/wiki#overview
 [version-and-compatibility]:https://github.com/gigya/wordpress/wiki#version-and-compatibility
@@ -93,4 +92,3 @@
 [b-each-site-has-a-separate-domain]:https://github.com/gigya/wordpress/wiki#b-each-site-has-a-separate-domain
 [troubleshooting]:https://github.com/gigya/wordpress/wiki#troubleshooting
 [general]:https://github.com/gigya/wordpress/wiki#general
-[contents]:https://github.com/gigya/wordpress/wiki#contents
