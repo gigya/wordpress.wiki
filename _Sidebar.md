@@ -45,6 +45,8 @@
 * [Troubleshooting][troubleshooting]
 * [General][general]
 * [Contents][contents]
+
+
 [wordpress-gconnector-for-giyga-integration]:https://github.com/gigya/wordpress/wiki#wordpress-gconnector-for-giyga-integration
 [overview]:https://github.com/gigya/wordpress/wiki#overview
 [version-and-compatibility]:https://github.com/gigya/wordpress/wiki#version-and-compatibility
