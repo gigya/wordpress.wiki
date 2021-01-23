@@ -1,6 +1,6 @@
 * [Wordpress  Gconnector  For  Giyga  Integration][wordpress-gconnector-for-giyga-integration]
 * [Overview][overview]
-* [Version  And  Compatibility][version-and-compatibility]
+** [Version  And  Compatibility][version-and-compatibility]
 * [Main  Features][main-features]
 * [Customer  Identity  Management][customer-identity-management]
 * [Registration  As  A  Service  Raas][registration-as-a-service-raas]
