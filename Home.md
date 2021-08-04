@@ -18,7 +18,7 @@ View update details on the latest and earlier versions in our change log .
 
 # Main Features
 ## Customer Identity Management  
-The Gigya plugin provides two main customer identity management packages:
+The SAP Customer Data Cloud GConnector provides two main customer identity management packages:
 
 ## Registration-as-a-Service (RaaS)
 An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options see Customer Identity.
@@ -35,28 +35,22 @@ Implementation of the Gigya plugin follows three stages:
 Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
 <i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
 
-## Installing the SAP Customer Data Cloud GConnector for Wordpress - New
-### Prerequisites
-Before using the SAP Customer Data Cloud GConnector for Wordpress you must have preinstalled the following:
-* GIT
-* Composer
-  
 ## Gigya Plugin and Widget Configuration
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
   
 ## Adding the Gigya Widgets
 As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may Use Gigya's WordPress Shortcodes for embedding Gigya widgets in your site with greater degree of flexibility.  
   
-For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.   
+For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.  
   
 For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
 
-# Installing the Gigya Plugin for WordPress
+# Installing the SAP Customer Data Cloud GConnector for WordPress
 Note that there are two modules for WordPress  
 * The core module  
 * The user deletion module.  
   
-If you are not using Gigya's user deletion module, you should **not** install it.  
+<i>If you are not using the user deletion module, you should **not** install it</i>.  
 
 ## Downloading and Installing the Core Module
 <i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
