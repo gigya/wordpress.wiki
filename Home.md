@@ -34,6 +34,12 @@ Implementation of the Gigya plugin follows three stages:
 ## Installing the Gigya Plugin for WordPress
 Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
 <i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
+
+## Installing the SAP Customer Data Cloud GConnector for Wordpress - New
+### Prerequisites
+Before using the SAP Customer Data Cloud GConnector for Wordpress you must have preinstalled the following:
+* GIT
+* Composer
   
 ## Gigya Plugin and Widget Configuration
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
@@ -58,7 +64,8 @@ If you are not using Gigya's user deletion module, you should **not** install it
 Follow the installation steps below:  
 
 * You must have an active Gigya/CDC account.
-* Access the Gigya Site Settings page and follow the steps described in the Setup Wiki page. Make sure you enable status updates in Facebook by checking the Enable publishing user actions checkbox on the Permissions page (see Permissions for a detailed explanation).  
+* You must have GIT installed.
+* You must have Composer installed (you can only install the GConnector via Composer).
   
 <i>For setting up the Gigya plugin for WordPress multi-site installations, see Using the Gigya Plugin in Multi-Site Installations.</i>  
 
