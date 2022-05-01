@@ -63,7 +63,7 @@ Follow the installation steps below:
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
 * In your WordPress Administration Panel, click Plugins in the main menu.  
-* You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/Before%20a%20field%20value%20from%20Gigya%20is%20saved.png" />  
+* You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
   
 <i>If you don't see Gigya's plugin listed try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
   
