@@ -63,12 +63,12 @@ Follow the installation steps below:
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
 * In your WordPress Administration Panel, click Plugins in the main menu.  
-* You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
+You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
   
-<i>If you don't see Gigya's plugin listed try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
+<i>If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
   
 * Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
-* In the sidebar you should now see a "Gigya" item.  
+* In the sidebar, you should now see a "Gigya" item.  
   
 ## RaaS
 Implementing Gigya's Registration-as-a-Service (RaaS) requires additional preparation. See Using RaaS with WordPress for implementation instructions and other important information.  
@@ -119,7 +119,7 @@ If you wish to extend or override the Gigya functionality using the WordPress "h
 ## Global Settings
 The settings in this section define basic configurations of the Gigya integration on your WordPress site.  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/wordpress984image.png?version=1&modificationDate=1595405704000&api=v2" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/the settings in this image define.png" />  
   
 | Field | Default | Description |
 | ----- | ------- | ----------- |
@@ -143,7 +143,7 @@ Additional parameters must be entered in "JavaScript Object Notation" (JSON) for
   
 For example, the following use of JSON sets values for the Global Conf object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired"}`  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/Additional_Parameters.jpg?version=1&modificationDate=1431458776000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/for example the following use of JSON.jpg" />  
   
 * <i>The Additional Parameters in all sections override existing configurations and must be used carefully.</i>  
 * <i>The Additional Parameters   cannot include events. or hooks.</i>  
@@ -156,7 +156,7 @@ There are three basic options, and the settings displayed vary depending on the 
 * WordPress + Social Login – This option enables Gigya's social login, allowing users to login to your site using their social networks and enabling the Login widget. User management is handled by WordPress.
 * Registration-as-a-Service – This option enables both Gigya's social login and Gigya's user management, giving you extended data and control over your site users and enabling the RaaS widget.  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/user_mng_settings.jpg?version=1&modificationDate=1431458784000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Registration as a service.jpg" />  
   
 ## WordPress + Social Login
 If you choose to enable Gigya's social login without Gigya's registration-as-a-service, the the following User Management Settings are displayed:  
@@ -180,7 +180,7 @@ If you choose to enable Gigya's social login without Gigya's registration-as-a-s
 |Biographical Info|Yes|Select Yes to map Gigya's User.bio field to WP's "Biographical Info" field. Once mapped, the WP field is populated from the Gigya field whenever a user registers.|
   
 <i>Mapping Gigya User Fields to WordPress Fields – Gigya plugin supports pushing data from Gigya's User object fields into WordPress user fields. 
-You may select below which fields to map. As a consequence, when a user registers the data will be copied from the RaaS fields to the corresponding mapped WordPress fields. Learn more in Mapping Gigya User Fields to WordPress Fields.</i>
+You may select below which fields to map. As a consequence, when a user registers, the data will be copied from the RaaS fields to the corresponding mapped WordPress fields. Learn more in Mapping Gigya User Fields to WordPress Fields.</i>
   
 Enabling Social Login activates the **Login widget**. You do not have to use the widget and can rely on existing WordPress links, which will open the standard WordPress login page with added social network options (see image). You can use the Login widget to customize the sign-in options within your site. See below for an explanation of how to add the Login widget.
 
@@ -253,7 +253,7 @@ The connector supports saving data from Gigya  fields to WordPress fields. The f
 * profile.firstName
 * profile.lastName  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-7%2015%3A11%3A45.png?version=1&modificationDate=1515330707000&api=v2" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/" />  
   
 To add field mapping definitions of your own, paste a JSON-like text into the Full field mapping box, according to the following format:  
   
@@ -279,12 +279,12 @@ Example:
 ## Field Mapping UI
 You can also add field mapping via the UI:  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/iswqwwmage.png?version=1&modificationDate=1568887933000&api=v2" />  
+<img src="https://dev.gigyademo.com/images/github/you can also add field mapping.png" />  
   
 ### Using Hooks for Advanced Field Mapping
 Before a field value from Gigya is saved to WordPress it can be modified by using a custom event. This allows you to customize your field mapping even further and to deal with complex object fields and/or fields that require reformatting.  
   
-<img src="https://developers.gigya.com/download/attachments/23102508/field_mapping_diagram.png?version=1&modificationDate=1468761615000&api=v2" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Before%20a%20field%20value%20from%20Gigya%20is%20saved.png" />  
   
 The name of the hook is `gigya_pre_field_mapping`. It is possible to modify the input array in any way, but an array with an identical structure must be returned.  
   
@@ -315,7 +315,7 @@ Following is an example hook that prettifies the registration date:
   
 Enabling Registration-as-a-Service enables the RaaS widget. You do not have to use this widget and can continue to rely on the standard WordPress login link, which will now open a Gigya login pop-up (see image) instead of the standard WordPress page.  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/login.jpg?version=1&modificationDate=1431458781000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/Enabling Registration-as-a-Service enables the RaaS widget.jpg" />  
   
 You can use the RaaS widget to customize the location, size and title of the login link. See below for an explanation of how to add the RaaS widget .  
   
@@ -334,11 +334,11 @@ Before you configure the session, we highly recommend that you familiarize yours
   
 To configure the length of the users' sessions:  
 1. In the connector configuration menu, select Session Management. 
-<img src="https://developers.gigya.com/download/attachments/8557977/SessionManagement.png?version=1&modificationDate=1516014742000&api=v2" />  
+<img src=""https://dev.gigyademo.com/images/github/wordpress/In the connector configuration menu, select Session Management..png /">  
   
 2. Choose the sessionType:  
   
-  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-1-15%2013%3A13%3A55.png?version=1&modificationDate=1516014836000&api=v2" />  
+  <img src="https://dev.gigyademo.com/images/github/wordpress/Choose the sessionType.png />  
   
 * Sliding: correlates to setting the sessionExpiration parameter to -1. Define the session duration in the next field.   
 * Fixed: The duration of the session equals to the defined session duration. Once that time has passed, the user is logged out.  
@@ -450,14 +450,14 @@ Note that the scheduler that is part of the user deletion configurations uses th
   
 **D. Configure the User Deletion Module**  
   1. Open the user deletion settings.  
-  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2014%3A13%3A17.png?version=1&modificationDate=1517746398000&api=v2" />  
+  <img src="https://dev.gigyademo.com/images/github/wordpress/Open the user deletion settings..png />  
   
   2. Select the action: whether to delete the users from the WordPress database (Full user deletion), or to flag them as having been deleted from the Gigya database (Tag deleted user). Note that the module includes two hooks, one for each 'deletion' type. For an explanation of the hooks, see below.  
   3. If you are using the WordPress cron job, set the frequency (in seconds) for running the job. This setting will work only if the WordPress cron is enabled (i.e. DISABLE_WP_CRON is not set to true in wp-config.php) (see Schedule the Deletion Task above).  
   4. Add the email address(es) to which a notification should be sent upon successful or failed completion of the deletion job.  
   5. Add the details of the Amazon S3 settings: Access key, Secret key, Server/region, Bucket name, Object key prefix.  
   6. Save changes.  
-  <img src="https://developers.gigya.com/download/attachments/8557977/image2018-2-4%2015%3A50%3A20.png?version=1&modificationDate=1517752222000&api=v2" />  
+  <img src="https://dev.gigyademo.com/images/github/wordpress/Before%20a%20field%20value%20from%20Gigya%20is%20saved.png" />  
   
 ### Handling Deletion Notification
 When users are tagged as deleted, an indication is added to the usermeta table in WordPress:  
@@ -509,11 +509,11 @@ Important Notes:
   
 To add a widget:  
 * Select Appearance and then click on Widgets. Users who choose RaaS (Registration-as-a-Service) in the User Management Settings will see a Gigya RaaS widget, users who choose Social Login will see a Gigya Login widget.  
-<img src="https://developers.gigya.com/download/attachments/8557977/widgets.jpg?version=1&modificationDate=1431458785000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Select Appearance and then click on Widgets..jpg" />  
 * Click on the Widget you want to add: Gigya comments, Gigya Gamification, Gigya Reactions or Gigya Share.  
 * Select a location: Primary sidebar, Content sidebar, or Footer widget area and then click the "Add Widget" button.  
     
-<img src="https://developers.gigya.com/download/thumbnails/8557977/widget-location.jpg?version=1&modificationDate=1431458784000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Select a location _Primary sidebar.jpg" />  
   
 A box will appear for entry of options specific to this widget (the example below shows the comments widget). Options available by widget:  
 * Comments – DEPRECATED.  
@@ -523,7 +523,7 @@ A box will appear for entry of options specific to this widget (the example belo
 * Reactions – DEPRECATED.  
 * Share – DEPRECATED.  
   
-<img src="https://developers.gigya.com/download/attachments/8557977/Comments-widget-example.jpg?version=1&modificationDate=1431458779000&api=v2&effects=border-simple,blur-border" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Share  Deprecated..jpg" />  
   
 # Using Gigya's WordPress Shortcodes
 The Gigya plugin provides a set of shortcodes as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites. Note that before embedding Gigya shortcodes, you must Install the Gigya WordPress plugin. After the installation configuration is required: you must at least specify User Management Settings and make sure the relevant features are enabled.  
