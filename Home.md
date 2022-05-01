@@ -11,7 +11,7 @@ WordPress versions 4.2.0 – 5.4.2
 PHP versions 7.0 – 7.4.3  
 To view the version of your Gigya WordPress plugin, go to the WordPress Admin Panel and select Gigya > Global Settings.  
 
-View update details on the latest and earlier versions in our change log .
+View update details on the latest and earlier versions in our change log.
 
 # Main Features
 ## Customer Identity Management  
@@ -40,7 +40,7 @@ As a final step, you may choose which widgets to add and where you want them in 
   
 For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.  
   
-For advanced users we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
+For advanced users, we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
 
 # Installing the SAP Customer Data Cloud GConnector for WordPress
 Note that there are two modules for WordPress  
@@ -63,7 +63,7 @@ Follow the installation steps below:
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
 * In your WordPress Administration Panel, click Plugins in the main menu.  
-* You should see your new plugin listed:  <img src="https://developers.gigya.com/download/attachments/8557977/Activate_plugin.gif?version=1&modificationDate=1431458775000&api=v2&effects=border-simple,blur-border" />  
+* You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/Before%20a%20field%20value%20from%20Gigya%20is%20saved.png" />  
   
 <i>If you don't see Gigya's plugin listed try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
   
