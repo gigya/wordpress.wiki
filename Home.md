@@ -315,7 +315,7 @@ Following is an example hook that prettifies the registration date:
   
 Enabling Registration-as-a-Service enables the RaaS widget. You do not have to use this widget and can continue to rely on the standard WordPress login link, which will now open a Gigya login pop-up (see image) instead of the standard WordPress page.  
   
-<img src="https://dev.gigyademo.com/images/github/Enabling Registration-as-a-Service enables the RaaS widget.jpg" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/Enabling Registration-as-a-Service enables the RaaS widget.jpg" />  
   
 You can use the RaaS widget to customize the location, size and title of the login link. See below for an explanation of how to add the RaaS widget .  
   
