@@ -5,9 +5,9 @@ Registration-as-a-Service (RaaS) is Gigya's end-to-end user management system pa
 
 To access the WordPress dashboard and sign in as an administrator, after activating Gigya's RaaS, enter **/wp-login.php?admin=true** after your site's URL, as in **http://<Your-Domain-Name>/wp-login.php?admin=true**.
 
-#Setup and Configuration
+# Setup and Configuration
 
-##Migrating User Data
+## Migrating User Data
 
 If you are already using WordPress user management you will need to migrate your WordPress user database to RaaS. Please contact your Gigya Customer Engagement Executive to perform this migration.
 
@@ -19,13 +19,13 @@ If you are already using WordPress user management you will need to migrate your
 
     Email is the required user identifier for a WordPress site by default. To configure your Gigya account appropriately:
 
-- Log into the Gigya Admin Console, go to the **Settings** page for your site, select **Registration-as-a-Service** and select **Policies**, or click [here](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DUserManagement360.Policy).
-- Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier.
-- Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
+    - Log into the Gigya Admin Console, go to the **Settings** page for your site, select **Registration-as-a-Service** and select **Policies**, or click [here](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DUserManagement360.Policy).
+    - Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier.
+    - Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
     **Note: 
 If your site was created before Feb 2015, upgrade your screen-sets in the Gigya console.**
 
-
+![](https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png)
 
 Select the Enable retrieving email addresses permission in the Permissions Information published on non-SAP site page in the console:
 This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
