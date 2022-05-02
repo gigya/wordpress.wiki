@@ -11,7 +11,7 @@ To access the WordPress dashboard and sign in as an administrator, after activat
 
 If you are already using WordPress user management you will need to migrate your WordPress user database to RaaS. Please contact your Gigya Customer Engagement Executive to perform this migration.
 
-##Gigya Configuration
+## Gigya Configuration
 
 - **Make sure that RaaS is enabled for your site:** RaaS is a premium package that requires separate activation. If it is not part of your site package please contact your Gigya Customer Engagement Executive.
 
@@ -27,19 +27,20 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
 
 ![](https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png)
 
-Select the Enable retrieving email addresses permission in the Permissions Information published on non-SAP site page in the console:
-This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
+    - Select the **Enable retrieving email addresses permission** in the [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) page in the console:
+    This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
+
+![](https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg)
 
 
+    - Edit your screen-sets to remove the **Create new account** link from the **Link Account** screen:
+        Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
 
-Edit your screen-sets to remove the Create new account link from the Link Account screen:
-Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
-
-Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
-Locate the Default-LinkAccounts screen-set and click its UI Builder link.
-In the UI Builder window's Screens list (on the left), select the Link Account screen.
-Locate the To create new account, click here at the bottom of the screen (see sceenshot), and erase it by clicking the X next to it.
-Click the Save Button.
+        - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
+        - Locate the Default-LinkAccounts screen-set and click its UI Builder link.
+        - In the UI Builder window's Screens list (on the left), select the Link Account screen.
+        - Locate the **To create new account**, click here at the bottom of the screen (see screenshot), and erase it by clicking the **X** next to it.
+        - Click the **Save** button.
 
 
 Edit your screen-sets to mark Email as a required field when completing registration:
