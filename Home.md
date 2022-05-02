@@ -59,7 +59,7 @@ Follow the installation steps below:
 * You must have GIT installed.
 * You must have Composer installed (you can only install the GConnector via Composer).
   
-<i>For setting up the Gigya plugin for WordPress multi-site installations, see Using the Gigya Plugin in Multi-Site Installations.</i>  
+    <i>For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).</i>  
 
 * Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
 * Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
