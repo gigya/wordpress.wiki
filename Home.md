@@ -7,11 +7,12 @@ The Gigya Plugin for WordPress allows you to integrate Gigya's customer identity
 # Version and Compatibility
 Gigya's WordPress GConnector is compatible with:
 
-WordPress versions 4.2.0 – 5.4.2  
-PHP versions 7.0 – 7.4.3  
+- WordPress versions 4.2.0 – 5.4.2  
+- PHP versions 7.0 – 7.4.3  
+
 To view the version of your Gigya WordPress plugin, go to the WordPress Admin Panel and select Gigya > Global Settings.  
 
-View update details on the latest and earlier versions in our change log.
+View update details on the latest and earlier versions in our [Change Log](https://github.com/gigya/wordpress/wiki/Change-Log).
 
 # Main Features
 ## Customer Identity Management  
