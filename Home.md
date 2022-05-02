@@ -31,7 +31,7 @@ Implementation of the Gigya plugin follows three stages:
   
 ## Installing the Gigya Plugin for WordPress
 Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
-<i>If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.</i>  
+**If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
 
 ## Gigya Plugin and Widget Configuration
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
@@ -51,7 +51,7 @@ Note that there are two modules for WordPress
 <i>If you are not using the user deletion module, you should **not** install it</i>.  
 
 ## Downloading and Installing the Core Module
-<i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
+**If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.**
   
 Prior to installation:  
 
@@ -59,7 +59,7 @@ Prior to installation:
 * You must have GIT installed.
 * You must have Composer installed (you can only install the GConnector via Composer).
   
-<i>For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).</i>  
+**For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).** 
 
 Follow the installation steps below:
 
@@ -68,7 +68,7 @@ Follow the installation steps below:
 3. In your WordPress Administration Panel, click **Plugins** in the main menu.  
 You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
   
-    <i>If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
+    If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again. 
   
 4. Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
     In the sidebar, you should now see a "Gigya" item.  
