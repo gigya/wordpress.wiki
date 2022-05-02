@@ -31,17 +31,17 @@ Implementation of the Gigya plugin follows three stages:
   
 ## Installing the Gigya Plugin for WordPress
 Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
-<i>If you are using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
+<i>If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.</i>  
 
 ## Gigya Plugin and Widget Configuration
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
   
 ## Adding the Gigya Widgets
-As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may Use Gigya's WordPress Shortcodes for embedding Gigya widgets in your site with greater degree of flexibility.  
+As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may use [Gigya's WordPress Shortcodes](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?) for embedding Gigya widgets in your site with greater degree of flexibility.  
   
-For compatibility with multi-site WordPress installations, see Using the Gigya Plugin in Multi-Site Installations.  
+For compatibility with multi-site WordPress installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).  
   
-For advanced users, we provide Advanced Customization options for customizing the implementation through code using Actions and Filters.  
+For advanced users, we provide [Advanced Customization](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141c51470b21014bbc5a10ce4041860.html?) options for customizing the implementation through code using [Actions and Filters](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141c51470b21014bbc5a10ce4041860.html?).  
 
 # Installing the SAP Customer Data Cloud GConnector for WordPress
 Note that there are two modules for WordPress  
