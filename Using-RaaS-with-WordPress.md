@@ -6,10 +6,13 @@ Registration-as-a-Service (RaaS) is Gigya's end-to-end user management system pa
 To access the WordPress dashboard and sign in as an administrator, after activating Gigya's RaaS, enter /wp-login.php?admin=true after your site's URL, as in http://<Your-Domain-Name>/wp-login.php?admin=true.
 
 #Setup and Configuration
+
 ##Migrating User Data
+
 If you are already using WordPress user management you will need to migrate your WordPress user database to RaaS. Please contact your Gigya Customer Engagement Executive to perform this migration.
 
 ##Gigya Configuration
+
 Make sure that RaaS is enabled for your site:RaaS is a premium package that requires separate activation. If it is not part of your site package please contact your Gigya Customer Engagement Executive.
 Set Email to be the Primary User Identifier:
 Email is the required user identifier for a WordPress site by default. To configure your Gigya account appropriately:
@@ -52,6 +55,7 @@ Optional (recommended) - add a required and unique username field to RaaS:
 WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string to make it unique. To enable users to define their own usernames, follow the instructions in Adding a Unique Required Username Field to the RaaS Registration flow.
 
 ##Initial WordPress Configuration
+
 The Gigya WordPress plugin must be installed.
 Your site's Gigya API keys must be entered in the Gigya plugin's Global Settings tab.
 Go to the Gigya plugin's User Management Settings tab, select the Registration-as-a-Service radio button.
@@ -75,6 +79,7 @@ You will see the RaaS Login screen:
 To further customize your RaaS implementation, please refer to Registration-as-a-Service settings and Advanced Customization.
 
 # Customizing Your RaaS Implementation
+
 In your WordPress dashboard, Under Gigya > Screen-Set Settings, here you will find options that enable you to customize your Customer Data Cloud implementation.
 
 
@@ -92,7 +97,8 @@ By default, Gigya's RaaS screen-sets are embedded in the site in place of the or
 
 
 
-## Mapping Gigya User Fields to WordPress Fields:
+## Mapping Gigya User Fields to WordPress Fields
+
 See full explanation in Mapping Additional Profile Fields from RaaS to WordPress below.
 
 Admin Login Roles:
@@ -116,7 +122,8 @@ All of the above fields are selected by default, and therefore mapped (since Gig
 
 Once mapped, the WordPress field will be populated and updated from the RaaS field each time a user registers, logs in or updates his profile (using RaaS update profile screen).
 
-Advanced Mapping - Using Hooks
+## Advanced Mapping - Using Hooks
+
 If you want to mirror additional fields, such as custom fields, you can do so using the gigya_after_raas_login hook. Learn more about Gigya hooks here.
 
 In the following example, we update the age field from RaaS Profile object into WordPress's user entity. The update will occur each time the user logs in to the site:
@@ -128,7 +135,8 @@ update_user_meta( $wp_user->ID, 'age', $gig_user['profile']['age'] );
 }
 Please note that an age field does not exist out of the box in WordPress's user entity, and in order for the following example to work, you would need to add an age field to the WordPress user entity.
 
-Admin Users, Roles and Permissions
+## Admin Users, Roles and Permissions
+
 By default, the RaaS integration embeds the RaaS login screen-set in the same DIV ID that is used for the WordPress login UI.
 
 To access the WordPress dashboard and sign in as an administrator after activating Gigya's RaaS, enter /wp-login.php?admin=true after your site's URL, as in http://<Your-Domain-Name>/wp-login.php?admin=true. Adding the ?admin=true overrides the above behavior, and brings back the WordPress login UI instead of RaaS.
@@ -145,7 +153,8 @@ RaaS provides a user management system but does not manage users' WordPress role
 
 It is possible, though not recommended, to expose the WordPress default login UI on /wp-login.php (without adding the ?admin=true). To do that, change the default login DIV ID under the Registration-as-a-Service settings. Note that only the roles that are configured under Admin Login Roles will be allowed to login via WordPress default login UI.
 
-Using the Gigya RaaS Widget
+## Using the Gigya RaaS Widget
+
 Enabling RaaS in your WordPress site enables the RaaSwidget, which you can use to add a customized Login link anywhere in your site .
 
 To use the widget:
@@ -162,7 +171,8 @@ The widget is added to the location you chose and a settings box is displayed. Y
 
 For details about the other widgets provided by the Gigya plugin, see Adding the Gigya Widgets to Your Site.
 
-Using the Gigya Custom Screen-Set Widget
+## Using the Gigya Custom Screen-Set Widget
+
 To use pre-configured Gigya custom screen-sets in WordPress, a widget should be created with the relevant screen-set configuration.
 
 To add the widget:
@@ -175,7 +185,8 @@ Select the location of the widget in the page and click the Add Widget button.
 The widget is added to the location you chose and a settings box is displayed.
 For details about the other widgets provided by the Gigya plugin, see Adding the Gigya Widgets to Your Site.
 
-Using the Gigya RaaS Shortcodes
+## Using the Gigya RaaS Shortcodes
+
 The Gigya plugin provides a set of shortcodesInformation published on non-SAP site as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites.
 
 The RaaS-related shortcodes are:
@@ -190,7 +201,8 @@ These shortcodes will not work if the RaaS plugin is disabled in the Dashboard.
 
 For details about the other shortcodes provided by the Gigya plugin, see Using Gigya's WordPress Shortcodes.
 
-Adding a Unique Required Username Field to the RaaS Registration flow
+# Adding a Unique Required Username Field to the RaaS Registration Flow
+
 To enable users to define their own usernames, thus promoting privacy, do the following:
 
 1. Add a username text field to your Registration and Registration Completion RaaS screens:
