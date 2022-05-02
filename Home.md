@@ -53,23 +53,25 @@ Note that there are two modules for WordPress
 ## Downloading and Installing the Core Module
 <i>If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.</i>  
   
-Follow the installation steps below:  
+Prior to installation:  
 
 * You must have an active Gigya/CDC account.
 * You must have GIT installed.
 * You must have Composer installed (you can only install the GConnector via Composer).
   
-    <i>For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).</i>  
+<i>For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).</i>  
 
-* Download the Gigya Plugin for WordPress here our Github, here: https://github.com/gigya/wordpress  
-* Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the /wp-content/plugins folder.  
-* In your WordPress Administration Panel, click Plugins in the main menu.  
+Follow the installation steps below:
+
+1. Download the Gigya Plugin for WordPress here on our Github: [https://github.com/gigya/wordpress](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fwordpress).  
+2. Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the **/wp-content/plugins** folder.  
+3. In your WordPress Administration Panel, click **Plugins** in the main menu.  
 You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
   
-<i>If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
+    <i>If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again.</i>  
   
-* Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
-* In the sidebar, you should now see a "Gigya" item.  
+4. Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
+    In the sidebar, you should now see a "Gigya" item.  
   
 ## RaaS
 Implementing Gigya's Registration-as-a-Service (RaaS) requires additional preparation. See Using RaaS with WordPress for implementation instructions and other important information.  
