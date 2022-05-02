@@ -1,4 +1,4 @@
-# **Wordpress GConnector for Giyga Integration**
+# **Wordpress GConnector for Gigya Integration**
 
 
 # Overview
