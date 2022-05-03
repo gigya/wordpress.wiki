@@ -33,19 +33,18 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
         - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
         - Locate the Default-LinkAccounts screen-set and click its UI Builder link.
         - In the UI Builder window's Screens list (on the left), select the Link Account screen.
-        - Locate the **To create new account**, click here at the bottom of the screen (see screenshot), and erase it by clicking the **X** next to it.
+        - Locate the **To create new account**, click here at the bottom of the screen (see screenshot below), and erase it by clicking the **X** next to it.
         - Click the **Save** button.
+       [](https://dev.gigyademo.com/images/github/wordpress/Click the Save Button.png)
 
-
-Edit your screen-sets to mark Email as a required field when completing registration:
-Even though you have specified that Email is the primary user identifier, it may not appear as a required field in the registration dialogs. To make sure, do the following:
-
-Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
-Locate the Default-RegistrationLogin screen-set and click its UI Builder link.
-Go to the Registration Completion screen.
-Click on the Email text box in the design canvas to open its settings.
-Select the Required checkbox (see screenshot below). A red asterisk should appear next to the Email label to mark it as a required field.
-Click the Save button and close the UI Builder window.
+    - Edit your screen-sets to mark Email as a required field when completing registration:
+    Even though you have specified that Email is the primary user identifier, it may not appear as a required field in the registration dialogs. To make sure, do the following:
+        - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
+        - Locate the Default-RegistrationLogin screen-set and click its UI Builder link.
+        - Go to the Registration Completion screen.
+        - Click on the Email text box in the design canvas to open its settings.
+        - Select the Required checkbox (see screenshot below). A red asterisk should appear next to the Email label to mark it as a required field.
+        - Click the Save button and close the UI Builder window.
 
 
 Optional (recommended) - add a required and unique username field to RaaS:
