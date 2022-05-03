@@ -13,7 +13,7 @@ If you are already using WordPress user management you will need to migrate your
 
 ## Gigya Configuration
 
-- **Make sure that RaaS is enabled for your site:** RaaS is a premium package that requires separate activation. If it is not part of your site package please contact your Gigya Customer Engagement Executive.
+- **Make sure that RaaS is enabled for your site:** RaaS is a premium package that requires separate activation. If it is not part of your site package, please contact your Gigya Customer Engagement Executive.
 
 - **Set Email to be the Primary User Identifier:**
 
@@ -54,27 +54,27 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
 
 ##Initial WordPress Configuration
 
-The Gigya WordPress plugin must be installed.
-Your site's Gigya API keys must be entered in the Gigya plugin's Global Settings tab.
-Go to the Gigya plugin's User Management Settings tab, select the Registration-as-a-Service radio button.
-Note
-Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the Screen-Sets Information published on non-SAP site page in the Gigya console.
+- The Gigya WordPress plugin must be [installed](#).
+- Your site's Gigya API keys must be entered in the Gigya plugin's [Global Settings](#) tab.
+- Go to the Gigya plugin's [User Management Settings]() tab, select the Registration-as-a-Service radio button.
+**Note
+Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.)**
 
-If your Gigya RaaS was set up in the Gigya Console after 10/26/2015, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.
-If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
-See Default Screen-Sets for more information.
+    - **If your Gigya RaaS was set up in the Gigya Console after 10/26/2015**, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.
+    - If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
 
-To test your screen-set settings, go to your front-end site, find the WordPress default Meta block, and click the Login link. This link should pop up the RaaS login screen.
+    See **Default Screen-Sets** for more information.
 
-In addition, a RaaS screen-set replaces WordPress's default login UI at /wp-login.php. When you go to /wp-login.php,instead of seeing WordPress default Login UI:
+To test your screen-set settings, go to your front-end site, find the WordPress default **Meta** block, and click the **Login** link. This link should pop up the RaaS login screen.
 
+In addition, a RaaS screen-set replaces WordPress's default login UI at **/wp-login.php**. When you go to **/wp-login.php**,instead of seeing WordPress default Login UI:
 
+[](https://dev.gigyademo.com/images/github/wordpress/In addition, a RaaS screen-set replaces.png)
 
 You will see the RaaS Login screen:
+[](https://dev.gigyademo.com/images/github/wordpress/You will see the RaaS Login screen.png)
 
-
-
-To further customize your RaaS implementation, please refer to Registration-as-a-Service settings and Advanced Customization.
+To further customize your RaaS implementation, please refer to [Registration-as-a-Service] settings and [Advanced Customization].
 
 # Customizing Your RaaS Implementation
 
