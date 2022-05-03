@@ -139,9 +139,9 @@ Please note that an age field does not exist out of the box in WordPress's user 
 
 By default, the RaaS integration embeds the RaaS login screen-set in the same DIV ID that is used for the WordPress login UI.
 
-To access the WordPress dashboard and sign in as an administrator after activating Gigya's RaaS, enter /wp-login.php?admin=true after your site's URL, as in http://<Your-Domain-Name>/wp-login.php?admin=true. Adding the ?admin=true overrides the above behavior, and brings back the WordPress login UI instead of RaaS.
+To access the WordPress dashboard and sign in as an administrator after activating Gigya's RaaS, enter **/wp-login.php?admin=true** after your site's URL, as in **http://<Your-Domain-Name>/wp-login.php?admin=true**. Adding the **?admin=true** overrides the above behavior, and brings back the WordPress login UI instead of RaaS.
 
-Users that have AdministratorInformation published on non-SAP site role or Super AdminInformation published on non-SAP site roles are allowed to login via the WordPress default login UI. In addition to these roles, only the roles that are configured under Admin Login Roles will be allowed to login via WordPress default login UI:
+Users that have [Administrator](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Administrator) role or [Super Admin](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FSuper_Admin_Menu) roles are allowed to log in via the WordPress default login UI. In addition to these roles, only the roles that are configured under Admin Login Roles will be allowed to login via WordPress default login UI:
 
 
 
