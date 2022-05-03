@@ -39,7 +39,7 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
 
     - **Edit your screen-sets to mark Email as a required field when completing registration**:
 
-    Even though you have specified that Email is the primary user identifier, it may not appear as a required field in the registration dialogs. To make sure, do the following:
+        Even though you have specified that Email is the primary user identifier, it may not appear as a required field in the registration dialogs. To make sure, do the following:
         - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
         - Locate the Default-RegistrationLogin screen-set and click its UI Builder link.
         - Go to the Registration Completion screen.
@@ -101,19 +101,21 @@ This section enables you to specify your profile screen-sets if you are not usin
     - **Admin Login Roles:**
     See full explanation in *Admin Users, Roles and Permissions* below.
 
-Mapping Additional Profile Fields from RaaS to WordPress
+## Mapping Additional Profile Fields from RaaS to WordPress
+
 RaaS overrides WordPress User Management. The user profile is managed by RaaS, and some basic user profile are mirrored in WordPress's user database.
 
 The following WordPress profile fields are required by WordPress, and so are automatically created and mirrored, regardless of configuration:
 
-Email
-Password
-Username
-On top of the basic required fields, you may configure which additional fields to map. Configuring mapped fields instructs the Gigya plugin to push data from RaaS Profile fields into WordPress user fields.
+- Email
+- Password
+- Username
 
-To configure go to WordPress Admin Panel under the Gigya entry select the User Management Settings tab, and roll down till you find the Mapping Gigya User Fields to WordPress Fields section. This section gives you the option to select which of the following WordPress user fields should be populated and updated from the RaaS Profile fields:
+On top of the basic required fields, you may configure which **additional fields to map**. Configuring mapped fields instructs the Gigya plugin to push data from RaaS Profile fields into WordPress user fields.
 
+To configure this, go to WordPress Admin Panel under the Gigya entry select the [User Management Settings tab](), and roll down till you find the **Mapping Gigya User Fields to WordPress Fields** section. This section gives you the option to select which of the following WordPress user fields should be populated and updated from the RaaS Profile fields:
 
+[](https://dev.gigyademo.com/images/github/wordpress/To configure go to WordPress Admin Panel.png)
 
 All of the above fields are selected by default, and therefore mapped (since Gigya-WordPress plugin version 5.1).
 
@@ -121,15 +123,16 @@ Once mapped, the WordPress field will be populated and updated from the RaaS fie
 
 ## Advanced Mapping - Using Hooks
 
-If you want to mirror additional fields, such as custom fields, you can do so using the gigya_after_raas_login hook. Learn more about Gigya hooks here.
+If you want to mirror additional fields, such as custom fields, you can do so using the **gigya_after_raas_login** hook. Learn more about Gigya hooks [here]here.
 
-In the following example, we update the age field from RaaS Profile object into WordPress's user entity. The update will occur each time the user logs in to the site:
+In the following example, we update the **age** field from RaaS [Profile](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41693e9270b21014bbc5a10ce4041860.html?) object into WordPress's user entity. The update will occur each time the user logs in to the site:
 
-add_action( 'gigya_after_raas_login', 'gigyaAfterRaasLogin', 10, 2);
+        add_action( 'gigya_after_raas_login', 'gigyaAfterRaasLogin', 10, 2);
 function gigyaAfterRaasLogin( $gig_user, $wp_user ) {
 // Update the WordPress nickname from Gigya’s nickname.
 update_user_meta( $wp_user->ID, 'age', $gig_user['profile']['age'] );
 }
+
 Please note that an age field does not exist out of the box in WordPress's user entity, and in order for the following example to work, you would need to add an age field to the WordPress user entity.
 
 ## Admin Users, Roles and Permissions
