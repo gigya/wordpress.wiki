@@ -58,8 +58,8 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
 - Your site's Gigya API keys must be entered in the Gigya plugin's [Global Settings](#) tab.
 - Go to the Gigya plugin's [User Management Settings]() tab, select the Registration-as-a-Service radio button.
 
-**Note
-Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.)**
+    **Note: 
+    Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets] (https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.)**
 
     - **If your Gigya RaaS was set up in the Gigya Console after 10/26/2015**, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.
     - If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
@@ -141,29 +141,30 @@ By default, the RaaS integration embeds the RaaS login screen-set in the same DI
 
 To access the WordPress dashboard and sign in as an administrator after activating Gigya's RaaS, enter **/wp-login.php?admin=true** after your site's URL, as in **http://<Your-Domain-Name>/wp-login.php?admin=true**. Adding the **?admin=true** overrides the above behavior, and brings back the WordPress login UI instead of RaaS.
 
-Users that have [Administrator](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Administrator) role or [Super Admin](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FSuper_Admin_Menu) roles are allowed to log in via the WordPress default login UI. In addition to these roles, only the roles that are configured under Admin Login Roles will be allowed to login via WordPress default login UI:
+Users that have [Administrator](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Administrator) role or [Super Admin](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FSuper_Admin_Menu) roles are allowed to log in via the WordPress default login UI. In addition to these roles, only the roles that are configured under **Admin Login Roles** will be allowed to log in via WordPress default login UI:
 
+[](https://dev.gigyademo.com/images/github/wordpress/Users that have AdministratorInformation published on non-SAP site role or Super AdminInformation published on non-SAP site roles.png)
 
+You may configure **Admin Login Roles** under the Registration-as-a-Service settings (within the WordPress Admin Panel under the Gigya entry).
 
-You may configure Admin Login Roles under the Registration-as-a-Service settings (within the WordPress Admin Panel under the Gigya entry).
-
-Custom roles will be listed bellow the out-of-the-box WordPress roles ( AuthorInformation published on non-SAP site , ContributorInformation published on non-SAP site and EditorInformation published on non-SAP site). You will not find the SubscriberInformation published on non-SAP site role under the Admin Login Roles configuration, since SubscriberInformation published on non-SAP site role is never allowed to login via the WordPress default login UI. The reason for the limitation is - site users (end users) should always register&login using via RaaS screen-sets. Logging-in via WordPress default login would create inconsistency and harms the systems integrity.
+Custom roles will be listed bellow the out-of-the-box WordPress roles ([Author](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Author), [Contributor](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Contributor), and [Editor](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Editor)). You will not find the [Subscriber](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Subscriber) role under the **Admin Login Roles** configuration, since [Subscriber](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Subscriber) role is never allowed to log in via the WordPress default login UI. The reason for the limitation is - site users (end users) should always register&login using via RaaS screen-sets. Logging-in via WordPress default login would create inconsistency and harms the systems integrity.
 
 RaaS provides a user management system but does not manage users' WordPress roles and permissions. Manage your users' roles and permissions via the WordPress Dashboard. Note that if an admin adds or edits a user in the WordPress dashboard, these changes are not synched with the Gigya database.
 
-It is possible, though not recommended, to expose the WordPress default login UI on /wp-login.php (without adding the ?admin=true). To do that, change the default login DIV ID under the Registration-as-a-Service settings. Note that only the roles that are configured under Admin Login Roles will be allowed to login via WordPress default login UI.
+It is possible, though **not recommended**, to expose the WordPress default login UI on /wp-login.php (without adding the ?admin=true). To do that, change the default login DIV ID under the Registration-as-a-Service settings. Note that only the roles that are configured under Admin Login Roles will be allowed to log in via WordPress default login UI.
 
 ## Using the Gigya RaaS Widget
 
-Enabling RaaS in your WordPress site enables the RaaSwidget, which you can use to add a customized Login link anywhere in your site .
+Enabling RaaS in your WordPress site enables the **RaaSwidget**, which you can use to add a customized Login link anywhere in your site.
 
 To use the widget:
 
-Go to Appearance > Widgets. If RaaS is enabled, the RaaS widget should be listed along with the other Gigya widgets.
+- Go to **Appearance > Widgets**. If RaaS is enabled, the RaaS widget should be listed along with the other Gigya widgets.
 
+[](https://dev.gigyademo.com/images/github/wordpress/Go to Appearance.jpg)
 
-Click the Gigya RaaS widget.
-Select the location of the widget in the page and click the Add Widget button.
+- Click the **Gigya RaaS** widget.
+    Select the location of the widget in the page and click the Add Widget button.
 
 
 The widget is added to the location you chose and a settings box is displayed. You can enter a Title for the link and/or choose Override to specify a custom height and width for the widget.
