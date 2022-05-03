@@ -46,7 +46,7 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
         - Click on the Email text box in the design canvas to open its settings.
         - Select the Required checkbox (see screenshot below). A red asterisk should appear next to the Email label to mark it as a required field.
         - Click the Save button and close the UI Builder window.
-         [](https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window..jpg)
+         [](https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window.jpg)
 
     - **Optional (recommended) - add a required and unique username field to RaaS**:
     
