@@ -90,7 +90,6 @@ Here you can set which screens the GConnector will use for the associated action
 
     **- Profile Screen-Sets:**
 This section enables you to specify your profile screen-sets if you are not using the default ones provided by Gigya. These screen-sets will be displayed instead of WordPress's default UI for displaying and editing the user profile. For more information, see [UI Builder](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d11df70b21014bbc5a10ce4041860.html?) and [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
-
     - DIV IDs:
     By default, Gigya's RaaS screen-sets are embedded in the site in place of the original WordPress forms for login, registration and editing profiles. This is accomplished by finding the DIV elements that are known to contain these forms and replacing the original forms with RaaS screen-sets. **The DIV IDs listed here must match the DIV IDs that actually appear in your site's HTML files.** If you use a custom theme that has different names for the login, registration and edit profile DIVs, you must enter these names here for this feature to function.[](https://dev.gigyademo.com/images/github/wordpress/By default, Gigya RaaS screen-sets are embedded.jpg)
 
@@ -128,10 +127,10 @@ If you want to mirror additional fields, such as custom fields, you can do so us
 In the following example, we update the **age** field from RaaS [Profile](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/41693e9270b21014bbc5a10ce4041860.html?) object into WordPress's user entity. The update will occur each time the user logs in to the site:
 
         add_action( 'gigya_after_raas_login', 'gigyaAfterRaasLogin', 10, 2);
-function gigyaAfterRaasLogin( $gig_user, $wp_user ) {
-// Update the WordPress nickname from Gigya’s nickname.
-update_user_meta( $wp_user->ID, 'age', $gig_user['profile']['age'] );
-}
+        function gigyaAfterRaasLogin( $gig_user, $wp_user ) {
+        // Update the WordPress nickname from Gigya’s nickname.
+        update_user_meta( $wp_user->ID, 'age', $gig_user['profile']['age'] );
+        }
 
 Please note that an age field does not exist out of the box in WordPress's user entity, and in order for the following example to work, you would need to add an age field to the WordPress user entity.
 
