@@ -52,7 +52,7 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
     
         WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string, to make it unique. To enable users to define their own usernames, follow the instructions in [Adding a Unique Required Username Field to the RaaS Registration Flow](#).
 
-##Initial WordPress Configuration
+## Initial WordPress Configuration
 
 - The Gigya WordPress plugin must be [installed](#).
 - Your site's Gigya API keys must be entered in the Gigya plugin's [Global Settings](#) tab.
