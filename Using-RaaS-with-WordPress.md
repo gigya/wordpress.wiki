@@ -195,35 +195,41 @@ For details about the other widgets provided by the Gigya plugin, see [Adding th
 
 ## Using the Gigya RaaS Shortcodes
 
-The Gigya plugin provides a set of shortcodesInformation published on non-SAP site as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites.
+The Gigya plugin provides a set of [shortcodes](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FShortcode) as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites.
 
 The RaaS-related shortcodes are:
 
-[gigya-raas-login] - displays a RaaS widget that consists of two links: Login and Registration. Each link opens the corresponding RaaSscreen. The widget is displayed only for users who are not logged in, and it disappears once they log in.
+- **[gigya-raas-login]** - displays a RaaS widget that consists of two links: Login and Registration. Each link opens the corresponding RaaSscreen. The widget is displayed only for users who are not logged in, and it disappears once they log in.
 
+    [](https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-login].png)
 
-[gigya-raas-profile] - displays a RaaS profile widget that includes the user's avatar and name as well as a Log Out link. The name is a link, and clicking it opens the RaaS Update Profile screen-set. This widget is displayed only for users who are logged in, and it disappears once they log out. There are no parameters for this shortcode, but you may customize its appearance using CSS.
+- **[gigya-raas-profile]** - displays a RaaS profile widget that includes the user's avatar and name as well as a Log Out link. The name is a link, and clicking it opens the RaaS [Update Profile](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?) screen-set. This widget is displayed only for users who are logged in, and it disappears once they log out. There are no parameters for this shortcode, but you may customize its appearance using CSS.
 
+    [](https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-profile].png)
 
 These shortcodes will not work if the RaaS plugin is disabled in the Dashboard.
 
-For details about the other shortcodes provided by the Gigya plugin, see Using Gigya's WordPress Shortcodes.
+For details about the other shortcodes provided by the Gigya plugin, see [Using Gigya's WordPress Shortcodes](#).
 
 # Adding a Unique Required Username Field to the RaaS Registration Flow
 
 To enable users to define their own usernames, thus promoting privacy, do the following:
 
-1. Add a username text field to your Registration and Registration Completion RaaS screens:
+1. Add a username text field to your **Registration** and **Registration Completion** RaaS screens:
 
-Log into the Gigya Admin Console and go to the Screen-SetsInformation published on non-SAP site page.
-Locate the Default-RegistrationLogin screen-set and click its UI Builder link.
-In the UI Builder window's Screens list (see image), select the Registration screen.
-Drag a new textbox into the screen (from the Controls on the bottom left).
+    - Log into the Gigya Admin Console and go to the [Screen-Sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page.
+    - Locate the **Default-RegistrationLogin** screen-set and click its **UI Builder** link.
+    - In the UI Builder window's **Screens** list (see image), select the **Registration** screen.
+       - Drag a new textbox into the screen (from the Controls on the bottom left).
+        
+        [](https://dev.gigyademo.com/images/github/wordpress/Drag a new textbox into the screen.png)
 
+        - Click on the textbox to select it, its details will appear on the right under **Properties** (see image).
+        
+        [](https://dev.gigyademo.com/images/github/wordpress/Click on the textbox to select it.jpg)
 
-Click on the textbox to select it, its details will appear on the right under Properties (see image).
+        - Change the **Mapped Field** to **Special Fields > username** and change the Label to **Username**. Tip: the field is actually mapped to profile.username, but the **Special Field** identifies it as a login ID.
 
+    - Repeat the stage 3 procedure in the **Registration Completion** screen.
 
-Change the Mapped Field to Special Fields > username and change the Label to Username. Tip: the field is actually mapped to profile.username, but the Special Field identifies it as a login ID.
-Repeat the stage 3 procedure in the Registration Completion screen.
-Click the Save button.
+    - Click the **Save** button.
