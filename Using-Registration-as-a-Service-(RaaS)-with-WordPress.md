@@ -31,16 +31,17 @@ If you are already using WordPress user management you will need to migrate your
     4. Select the **Enable retrieving email addresses permission** in the [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) page in the console:
     This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
 
-    <img src="https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg">
+        <img src="https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg">
 
     5. **Edit your screen-sets to remove the Create new account link from the Link Account screen**:
         Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
 
-        - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
+        - Go to the [Screen-sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page in the Gigya console.
         - Locate the Default-LinkAccounts screen-set and click its UI Builder link.
         - In the UI Builder window's Screens list (on the left), select the Link Account screen.
         - Locate the **To create new account**, click here at the bottom of the screen (see screenshot below), and erase it by clicking the **X** next to it.
         - Click the **Save** button.
+
        <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save Button.png">
 
     - **Edit your screen-sets to mark Email as a required field when completing registration**:
