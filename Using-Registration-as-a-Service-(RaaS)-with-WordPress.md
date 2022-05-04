@@ -22,7 +22,7 @@ If you are already using WordPress user management you will need to migrate your
     - Log into the Gigya Admin Console, go to the **Settings** page for your site, select **Registration-as-a-Service** and select **Policies**, or click [here](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DUserManagement360.Policy).
     - Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier.
     - Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
-    ![](https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png)
+    <img src="https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png">
     **Note: 
 If your site was created before Feb 2015, upgrade your screen-sets in the Gigya console.**
     - Select the **Enable retrieving email addresses permission** in the [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) page in the console:
@@ -35,7 +35,7 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
         - In the UI Builder window's Screens list (on the left), select the Link Account screen.
         - Locate the **To create new account**, click here at the bottom of the screen (see screenshot below), and erase it by clicking the **X** next to it.
         - Click the **Save** button.
-       [](https://dev.gigyademo.com/images/github/wordpress/Click the Save Button.png)
+       <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save Button.png">
 
     - **Edit your screen-sets to mark Email as a required field when completing registration**:
 
@@ -46,7 +46,7 @@ If your site was created before Feb 2015, upgrade your screen-sets in the Gigya 
         - Click on the Email text box in the design canvas to open its settings.
         - Select the Required checkbox (see screenshot below). A red asterisk should appear next to the Email label to mark it as a required field.
         - Click the Save button and close the UI Builder window.
-         [](https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window.jpg)
+         <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window.jpg">
 
     - **Optional (recommended) - add a required and unique username field to RaaS**:
     
@@ -70,10 +70,10 @@ To test your screen-set settings, go to your front-end site, find the WordPress 
 
 In addition, a RaaS screen-set replaces WordPress's default login UI at **/wp-login.php**. When you go to **/wp-login.php**,instead of seeing WordPress default Login UI:
 
-[](https://dev.gigyademo.com/images/github/wordpress/In addition, a RaaS screen-set replaces.png)
+<img src="https://dev.gigyademo.com/images/github/wordpress/In addition, a RaaS screen-set replaces.png">
 
 You will see the RaaS Login screen:
-[](https://dev.gigyademo.com/images/github/wordpress/You will see the RaaS Login screen.png)
+<img src="https://dev.gigyademo.com/images/github/wordpress/You will see the RaaS Login screen.png">
 
 To further customize your RaaS implementation, please refer to [Registration-as-a-Service] settings and [Advanced Customization].
 
@@ -81,7 +81,7 @@ To further customize your RaaS implementation, please refer to [Registration-as-
 
 In your WordPress dashboard, under **Gigya > Screen-Set Settings**, you will find options that enable you to customize your Customer Data Cloud implementation.
 
-[](https://dev.gigyademo.com/images/github/wordpress/In your...)
+<img src="https://dev.gigyademo.com/images/github/wordpress/In your...">
 
 Here you can set which screens the GConnector will use for the associated actions.
 
@@ -92,7 +92,8 @@ Here you can set which screens the GConnector will use for the associated action
 This section enables you to specify your profile screen-sets if you are not using the default ones provided by Gigya. These screen-sets will be displayed instead of WordPress's default UI for displaying and editing the user profile. For more information, see [UI Builder](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d11df70b21014bbc5a10ce4041860.html?) and [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
 
     **- DIV IDs**:
-    By default, Gigya's RaaS screen-sets are embedded in the site in place of the original WordPress forms for login, registration and editing profiles. This is accomplished by finding the DIV elements that are known to contain these forms and replacing the original forms with RaaS screen-sets. **The DIV IDs listed here must match the DIV IDs that actually appear in your site's HTML files.** If you use a custom theme that has different names for the login, registration and edit profile DIVs, you must enter these names here for this feature to function.[](https://dev.gigyademo.com/images/github/wordpress/By default, Gigya RaaS screen-sets are embedded.jpg)
+    By default, Gigya's RaaS screen-sets are embedded in the site in place of the original WordPress forms for login, registration and editing profiles. This is accomplished by finding the DIV elements that are known to contain these forms and replacing the original forms with RaaS screen-sets. **The DIV IDs listed here must match the DIV IDs that actually appear in your site's HTML files.** If you use a custom theme that has different names for the login, registration and edit profile DIVs, you must enter these names here for this feature to function.
+<img src="https://dev.gigyademo.com/images/github/wordpress/By default, Gigya RaaS screen-sets are embedded.jpg">
 
     **- Mapping Gigya User Fields to WordPress Fields**
 
@@ -115,7 +116,7 @@ On top of the basic required fields, you may configure which **additional fields
 
 To configure this, go to WordPress Admin Panel under the Gigya entry select the [User Management Settings tab](), and roll down till you find the **Mapping Gigya User Fields to WordPress Fields** section. This section gives you the option to select which of the following WordPress user fields should be populated and updated from the RaaS Profile fields:
 
-[](https://dev.gigyademo.com/images/github/wordpress/To configure go to WordPress Admin Panel.png)
+<img src="https://dev.gigyademo.com/images/github/wordpress/To configure go to WordPress Admin Panel.png">
 
 All of the above fields are selected by default, and therefore mapped (since Gigya-WordPress plugin version 5.1).
 
@@ -143,7 +144,7 @@ To access the WordPress dashboard and sign in as an administrator after activati
 
 Users that have [Administrator](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FRoles_and_Capabilities%23Administrator) role or [Super Admin](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FSuper_Admin_Menu) roles are allowed to log in via the WordPress default login UI. In addition to these roles, only the roles that are configured under **Admin Login Roles** will be allowed to log in via WordPress default login UI:
 
-[](https://dev.gigyademo.com/images/github/wordpress/Users that have AdministratorInformation published on non-SAP site role or Super AdminInformation published on non-SAP site roles.png)
+<img src="https://dev.gigyademo.com/images/github/wordpress/Users that have AdministratorInformation published on non-SAP site role or Super AdminInformation published on non-SAP site roles.png">
 
 You may configure **Admin Login Roles** under the Registration-as-a-Service settings (within the WordPress Admin Panel under the Gigya entry).
 
@@ -161,17 +162,17 @@ To use the widget:
 
 - Go to **Appearance > Widgets**. If RaaS is enabled, the RaaS widget should be listed along with the other Gigya widgets.
 
-[](https://dev.gigyademo.com/images/github/wordpress/Go to Appearance.jpg)
+<img src="https://dev.gigyademo.com/images/github/wordpress/Go to Appearance.jpg">
 
 - Click the **Gigya RaaS** widget.
 
 - Select the location of the widget in the page and click the **Add Widget** button.
 
-    [](https://dev.gigyademo.com/images/github/wordpress/Select the location of the widget.jpg)
+    <img src="https://dev.gigyademo.com/images/github/wordpress/Select the location of the widget.jpg">
 
     - The widget is added to the location you chose and a settings box is displayed. You can enter a **Title** for the link and/or choose **Override** to specify a custom height and width for the widget.
 
-[](https://dev.gigyademo.com/images/github/wordpress/The widget is added to the location.jpg)
+<img src="https://dev.gigyademo.com/images/github/wordpress/The widget is added to the location.jpg">
 
 For details about the other widgets provided by the Gigya plugin, see [Adding the Gigya Widgets to Your Site](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).
 
@@ -185,7 +186,7 @@ To add the widget:
 
 - Click the SAP CDC Screen-Set widget.
 
-[](https://dev.gigyademo.com/images/github/wordpress/Click the SAP CDC Screen-Set.png)
+<img src="https://dev.gigyademo.com/images/github/wordpress/Click the SAP CDC Screen-Set.png">
 
 - Select the location of the widget in the page and click the **Add Widget** button.
 
@@ -201,11 +202,11 @@ The RaaS-related shortcodes are:
 
 - **[gigya-raas-login]** - displays a RaaS widget that consists of two links: Login and Registration. Each link opens the corresponding RaaSscreen. The widget is displayed only for users who are not logged in, and it disappears once they log in.
 
-    [](https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-login].png)
+    <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-login].png">
 
 - **[gigya-raas-profile]** - displays a RaaS profile widget that includes the user's avatar and name as well as a Log Out link. The name is a link, and clicking it opens the RaaS [Update Profile](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?) screen-set. This widget is displayed only for users who are logged in, and it disappears once they log out. There are no parameters for this shortcode, but you may customize its appearance using CSS.
 
-    [](https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-profile].png)
+    <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-profile].png">
 
 These shortcodes will not work if the RaaS plugin is disabled in the Dashboard.
 
@@ -220,11 +221,11 @@ To enable users to define their own usernames, thus promoting privacy, add a use
 3. In the UI Builder window's **Screens** list (see image), select the **Registration** screen.
    - Drag a new textbox into the screen (from the Controls on the bottom left).
         
-        [](https://dev.gigyademo.com/images/github/wordpress/Drag a new textbox into the screen.png)
+        <img src="https://dev.gigyademo.com/images/github/wordpress/Drag a new textbox into the screen.png">
 
     - Click on the textbox to select it, its details will appear on the right under **Properties** (see image).
         
-        [](https://dev.gigyademo.com/images/github/wordpress/Click on the textbox to select it.jpg)
+        <img src="https://dev.gigyademo.com/images/github/wordpress/Click on the textbox to select it.jpg">
 
     - Change the **Mapped Field** to **Special Fields > username** and change the Label to **Username**. Tip: the field is actually mapped to profile.username, but the **Special Field** identifies it as a login ID.
 
