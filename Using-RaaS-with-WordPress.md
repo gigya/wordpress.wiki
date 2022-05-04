@@ -215,19 +215,19 @@ For details about the other shortcodes provided by the Gigya plugin, see [Using 
 
 To enable users to define their own usernames, thus promoting privacy, add a username text field to your **Registration** and **Registration Completion** RaaS screens:
 
-- Log into the Gigya Admin Console and go to the [Screen-Sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page.
-- Locate the **Default-RegistrationLogin** screen-set and click its **UI Builder** link.
-- In the UI Builder window's **Screens** list (see image), select the **Registration** screen.
+1. Log into the Gigya Admin Console and go to the [Screen-Sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page.
+2. Locate the **Default-RegistrationLogin** screen-set and click its **UI Builder** link.
+3. In the UI Builder window's **Screens** list (see image), select the **Registration** screen.
    - Drag a new textbox into the screen (from the Controls on the bottom left).
         
-    [](https://dev.gigyademo.com/images/github/wordpress/Drag a new textbox into the screen.png)
+        [](https://dev.gigyademo.com/images/github/wordpress/Drag a new textbox into the screen.png)
 
     - Click on the textbox to select it, its details will appear on the right under **Properties** (see image).
         
-    [](https://dev.gigyademo.com/images/github/wordpress/Click on the textbox to select it.jpg)
+        [](https://dev.gigyademo.com/images/github/wordpress/Click on the textbox to select it.jpg)
 
     - Change the **Mapped Field** to **Special Fields > username** and change the Label to **Username**. Tip: the field is actually mapped to profile.username, but the **Special Field** identifies it as a login ID.
 
-- Repeat the stage 3 procedure in the **Registration Completion** screen.
+4. Repeat the stage 3 procedure in the **Registration Completion** screen.
 
-- Click the **Save** button.
+5. Click the **Save** button.
