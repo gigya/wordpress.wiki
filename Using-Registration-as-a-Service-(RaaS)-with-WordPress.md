@@ -34,6 +34,7 @@ If you are already using WordPress user management you will need to migrate your
         <img src="https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg">
 
     5. **Edit your screen-sets to remove the Create new account link from the Link Account screen**:
+        
         Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
 
         - Go to the [Screen-sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page in the Gigya console.
@@ -47,17 +48,18 @@ If you are already using WordPress user management you will need to migrate your
     - **Edit your screen-sets to mark Email as a required field when completing registration**:
 
         Even though you have specified that Email is the primary user identifier, it may not appear as a required field in the registration dialogs. To make sure, do the following:
-        - Go to the Screen-setsInformation published on non-SAP site page in the Gigya console.
-        - Locate the Default-RegistrationLogin screen-set and click its UI Builder link.
-        - Go to the Registration Completion screen.
-        - Click on the Email text box in the design canvas to open its settings.
-        - Select the Required checkbox (see screenshot below). A red asterisk should appear next to the Email label to mark it as a required field.
-        - Click the Save button and close the UI Builder window.
+        - Go to the [Screen-sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page in the Gigya console.
+        - Locate the **Default-RegistrationLogin** screen-set and click its **UI Builder** link.
+        - Go to the **Registration Completion** screen.
+        - Click on the **Email** text box in the design canvas to open its settings.
+        - Select the **Required** checkbox (see screenshot below). A red asterisk should appear next to the **Email** label to mark it as a required field.
+        - Click the **Save** button and close the **UI Builder** window.
+
          <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window.jpg">
 
     - **Optional (recommended) - add a required and unique username field to RaaS**:
     
-        WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string, to make it unique. To enable users to define their own usernames, follow the instructions in [Adding a Unique Required Username Field to the RaaS Registration Flow](#).
+        WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string, to make it unique. To enable users to define their own usernames, follow the instructions in [Adding a Unique Required Username Field to the RaaS Registration Flow](# Adding a Unique Required Username Field to the RaaS Registration Flow).
 
 ## Initial WordPress Configuration
 
