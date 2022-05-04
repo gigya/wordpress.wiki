@@ -23,10 +23,10 @@ If you are already using WordPress user management you will need to migrate your
     2. Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier.
     3. Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
 
-    <img src="https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png">
+        <img src="https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png">
     
-    **Note: 
-    If your site was created before Feb 2015, upgrade your screen-sets in the Gigya console.**
+        **Note: 
+        If your site was created before Feb 2015, upgrade your screen-sets in the Gigya console.**
 
     4. Select the **Enable retrieving email addresses permission** in the [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) page in the console:
     This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
