@@ -33,7 +33,7 @@ If you are already using WordPress user management you will need to migrate your
 
         <img src="https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg">
 
-    5. **Edit your screen-sets to remove the Create new account link from the Link Account screen**:
+    - **Edit your screen-sets to remove the Create new account link from the Link Account screen**:
         
         Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
 
