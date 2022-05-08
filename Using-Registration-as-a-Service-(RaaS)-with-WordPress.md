@@ -59,7 +59,7 @@ If you are already using WordPress user management you will need to migrate your
 
     - **Optional (recommended) - add a required and unique username field to RaaS**:
     
-        WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string, to make it unique. To enable users to define their own usernames, follow the instructions in [Adding a Unique Required Username Field to the RaaS Registration Flow](# Adding a Unique Required Username Field to the RaaS Registration Flow).
+        WordPress requires a unique username field. By default, if a username field is not provided from RaaS, or is not unique, the module generates a unique username field based on the user's first name and an additional string, to make it unique. To enable users to define their own usernames, follow the instructions in [Adding a Unique Required Username Field to the RaaS Registration Flow](#Adding a Unique Required Username Field to the RaaS Registration Flow).
 
 ## Initial WordPress Configuration
 
@@ -115,7 +115,7 @@ Here you can set which screens the GConnector will use for the associated action
 
 - **Admin Login Roles:**
     
-    See full explanation in [Admin Users, Roles and Permissions](#Admin Users, Roles and Permissions) below.
+    See full explanation in [Admin Users, Roles and Permissions](#Admin-Users,-Roles-and-Permissions) below.
 
 ## Mapping Additional Profile Fields from RaaS to WordPress
 
