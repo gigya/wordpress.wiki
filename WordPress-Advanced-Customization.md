@@ -8,7 +8,7 @@ Gigya's WordPress plugin provide the following actions:
 
 | Action Name |	Parameters | Description |
 | ---- | ---- | ---- |
-| gigya_after_raas_login |     $gigya_account - Gigya’s account object.     $wp_user - WP user object |     Action after RaaS login.     Among other this action allows you to Map Profile Fields from RaaS to WordPress |
+| gigya_after_raas_login |  <ul><li>$gigya_account - Gigya’s account object.</li><li>$wp_user - WP user object</li></ul> |     Action after RaaS login.     Among other this action allows you to Map Profile Fields from RaaS to WordPress |
 
 gigya_after_social_login	
 $gigya_user- Gigya’s user object.
@@ -40,7 +40,7 @@ Filters give you the possibility to modify a set of parameters of a method call 
 | Filter Name |	Parameters | Description |
 | ---- | ---- | ---- |
 | gigya_login_params | $params | Allows you to modify the [Wordpress + Social Login](#Social-Widgets) settings and add additional parameters that are supported by the [socialize.showLoginUI](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417916f470b21014bbc5a10ce4041860.html?) API method. |
-| gigya_raas_params | $params | Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method. |
+| gigya_raas_params | $params | Allows you to modify the [Registration-as-a-Service](#WordPress) settings and add additional parameters that are supported by the [accounts.showScreenSet](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/413a5b7170b21014bbc5a10ce4041860.html?) API method. |
 | gigya_feed_params |  <img src="https://dev.gigyademo.com/images/github/wordpress/gigya_feed_params.png"> | Deprecated. |
 
 ## Code Example
