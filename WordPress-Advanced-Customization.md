@@ -32,15 +32,16 @@ In the following example, we use the "gigya_after_raas_login" action to update t
     update_user_meta( $wp_user->ID, 'nickname', $gig_user['profile']['nickname'] );
     }
 
-Please note that an age field does not exist Out-Of-The-Box in WordPress's user entity. For the following example to work, you would need to preliminary add an Age field to the WP user entity.
+Please note that an age field does not exist Out-Of-The-Box in WordPress's user entity. For the above example to work, you would need to preliminary add an Age field to the WP user entity.
 
 ## Filters
-Filter gives you the possibility to modify a set of parameters of a method call before it is sent to Gigya server. Gigya's WordPress plugin provide the following filters:
+Filters give you the possibility to modify a set of parameters of a method call before it is sent to Gigya server. Gigya's WordPress plugin provides the following filters:
 
-Filter Name	Parameters	Description
-gigya_login_params	$params	Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method.
-gigya_raas_params	$params	Allows you to modify the Registration-as-a-Service settings and add additional parameters that are supported by the accounts.showScreenSet API method.
-gigya_feed_params		Deprecated.
+| Filter Name |	Parameters | Description |
+| ---- | ---- | ---- |
+| gigya_login_params | $params | Allows you to modify the [Wordpress + Social Login](#Social-Widgets) settings and add additional parameters that are supported by the [socialize.showLoginUI](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417916f470b21014bbc5a10ce4041860.html?) API method. |
+| gigya_raas_params | $params | Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method. |
+| gigya_feed_params | $params | Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method. |
 
 ## Code Example
 In the following example, we use the "gigya_gamification_params" filter to add a custom Gamification challenge:
