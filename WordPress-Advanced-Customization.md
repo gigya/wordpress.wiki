@@ -8,7 +8,7 @@ Gigya's WordPress plugin provide the following actions:
 
 | Action Name |	Parameters | Description |
 | ---- | ---- | ---- |
-| gigya_after_raas_login |  <ul><li>$gigya_account - Gigya’s account object.</li><li>$wp_user - WP user object</li></ul> | <p>Action after RaaS login.</p><br /><p>Among other this action allows you to Map Profile Fields from RaaS to WordPress.</p> |
+| gigya_after_raas_login |  <ul><li>$gigya_account - Gigya’s account object.</li><li>$wp_user - WP user object</li></ul> | <p></p><p>Action after RaaS login.</p><br /><p>Among other this action allows you to Map Profile Fields from RaaS to WordPress.</p> |
 
 gigya_after_social_login	
 $gigya_user- Gigya’s user object.
