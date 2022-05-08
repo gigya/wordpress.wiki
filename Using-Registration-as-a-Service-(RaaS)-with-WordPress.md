@@ -211,7 +211,7 @@ For details about the other widgets provided by the Gigya plugin, see [Adding th
 
 ## Using the Gigya RaaS Shortcodes
 
-The Gigya plugin provides a set of [shortcodes](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FShortcode) as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites.
+The Gigya plugin provides a set of <a href="https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FShortcode" target="_blank">shortcodes</a> as an alternative means for embedding Gigya's WordPress Widgets in your site. Using shortcodes allows a greater degree of flexibility in the placement and usage of Widgets on WordPress sites.
 
 The RaaS-related shortcodes are:
 
