@@ -67,13 +67,13 @@ If you are already using WordPress user management you will need to migrate your
 - Your site's Gigya API keys must be entered in the Gigya plugin's [Global Settings](#) tab.
 - Go to the Gigya plugin's [User Management Settings]() tab, select the Registration-as-a-Service radio button.
 
-    ***Note:** 
-    Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets] (https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.
+    **Note:** 
+    Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.**
 
-    - If your Gigya RaaS was set up in the Gigya Console after 10/26/2015**, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.
-    - If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.
+    **- If your Gigya RaaS was set up in the Gigya Console after 10/26/2015**, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.**
+    **- If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.**
 
-    See **Default Screen-Sets** for more information.*
+    **See [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?) for more information.**
 
 To test your screen-set settings, go to your front-end site, find the WordPress default **Meta** block, and click the **Login** link. This link should pop up the RaaS login screen.
 
@@ -91,15 +91,16 @@ To further customize your RaaS implementation, please refer to [Registration-as-
 
 In your WordPress dashboard, under **Gigya > Screen-Set Settings**, you will find options that enable you to customize your Customer Data Cloud implementation.
 
-<img src="https://dev.gigyademo.com/images/github/wordpress/In your...">
+<img src="https://dev.gigyademo.com/images/github/wordpress/In your WordPress dashboard, Under Gigya.png">
 
 Here you can set which screens the GConnector will use for the associated actions.
 
     - **Login/Registration Screen-Sets:**
+    
     This section enables you to specify your login/registration **screen-sets** if you are not using the default ones provided by Gigya. These screen-sets will be displayed instead of WordPress's default UI for login and registration. There is a login/registration screen-set for web and one for mobile devices. In addition, if you are not using the default screen-sets, you should specify the names of the specific **screens** for login and for registration. For more information, see [UI Builder](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d11df70b21014bbc5a10ce4041860.html?) and [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
 
     **- Profile Screen-Sets:**
-This section enables you to specify your profile screen-sets if you are not using the default ones provided by Gigya. These screen-sets will be displayed instead of WordPress's default UI for displaying and editing the user profile. For more information, see [UI Builder](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d11df70b21014bbc5a10ce4041860.html?) and [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
+    This section enables you to specify your profile screen-sets if you are not using the default ones provided by Gigya. These screen-sets will be displayed instead of WordPress's default UI for displaying and editing the user profile. For more information, see [UI Builder](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417d11df70b21014bbc5a10ce4041860.html?) and [Default Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).
 
     **- DIV IDs**:
     By default, Gigya's RaaS screen-sets are embedded in the site in place of the original WordPress forms for login, registration and editing profiles. This is accomplished by finding the DIV elements that are known to contain these forms and replacing the original forms with RaaS screen-sets. **The DIV IDs listed here must match the DIV IDs that actually appear in your site's HTML files.** If you use a custom theme that has different names for the login, registration and edit profile DIVs, you must enter these names here for this feature to function.
