@@ -1,18 +1,15 @@
-This document described advanced customization options for the Gigya Plugin for WordPress.
+This document described advanced customization options for the [Gigya Plugin for WordPress](#WordPress).
 
 # Hooks - Actions and Filters
-Gigya plugin provides a set of hooks that provide windows for extending or overriding the Gigya functionality. You can create your own custom pluginInformation published on non-SAP site and implement any of the actions and filtersInformation published on non-SAP site specified below.
+Gigya plugin provides a set of hooks that provide windows for extending or overriding the Gigya functionality. You can create your own [custom plugin](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FWriting_a_Plugin) and implement any of the [actions and filters](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fcodex.wordpress.org%2FPlugin_API) specified below.
 
 ## Actions
 Gigya's WordPress plugin provide the following actions:
 
-Action Name	Parameters	Description
-gigya_after_raas_login	
-$gigya_account - Gigya’s account object.
-$wp_user - WP user object
-Action after RaaS login.
-
-Among other this action allows you to Map Profile Fields from RaaS to WordPress
+| Action Name |	Parameters | Description |
+| ---- | ---- | ---- |
+| gigya_after_raas_login | * $gigya_account - Gigya’s account object. 
+*  $wp_user - WP user object | Action after RaaS login. Among other this action allows you to Map Profile Fields from RaaS to WordPress |
 
 gigya_after_social_login	
 $gigya_user- Gigya’s user object.
