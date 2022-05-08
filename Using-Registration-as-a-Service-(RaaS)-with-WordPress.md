@@ -200,15 +200,15 @@ To use pre-configured Gigya custom screen-sets in WordPress, a widget should be 
 
 To add the widget:
 
-- Go to **Appearance > Widgets**. Add the Gigya Custom Screen-Set widget to the relevant UI element, as follows.
+1. Go to **Appearance > Widgets**. Add the **Gigya Custom Screen-Set** widget to the relevant UI element (follow the below steps).
 
-- Click the SAP CDC Screen-Set widget.
+2. Click the **SAP CDC Screen-Set** widget.
 
-> <img src="https://dev.gigyademo.com/images/github/wordpress/Click the SAP CDC Screen-Set.png">
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/Click the SAP CDC Screen-Set.png">
 
-- Select the location of the widget in the page and click the **Add Widget** button.
+3. Select the location of the widget in the page and click the **Add Widget** button.
 
-- The widget is added to the location you chose and a settings box is displayed.
+The widget is added to the location you chose and a settings box is displayed.
 
 For details about the other widgets provided by the Gigya plugin, see [Adding the Gigya Widgets to Your Site](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).
 
