@@ -26,12 +26,13 @@ Action before Social Login register new user to WP. Provides you with a way to a
 ## Code Example
 In the following example, we use the "gigya_after_raas_login" action to update the age field from RaaS Profile object into WordPress's user entity. The update will occur each time the user logs-in to the site:
 
-add_action( 'gigya_after_raas_login', 'gigyaAfterRaasLogin', 10, 2 );
-function gigyaAfterRaasLogin( $gig_user, $wp_user ) {
-// Update the WP nickname from Gigya’s nickname.
-update_user_meta( $wp_user->ID, 'nickname', $gig_user['profile']['nickname'] );
-}
-Please note that an age field does not exist Out-Of-The-Box in WordPress's user entity, and in order for the following example to work, you would need to preliminary add an age field to the WP user entity.
+    add_action( 'gigya_after_raas_login', 'gigyaAfterRaasLogin', 10, 2 );
+    function gigyaAfterRaasLogin( $gig_user, $wp_user ) {
+    // Update the WP nickname from Gigya’s nickname.
+    update_user_meta( $wp_user->ID, 'nickname', $gig_user['profile']['nickname'] );
+    }
+
+Please note that an age field does not exist Out-Of-The-Box in WordPress's user entity. For the following example to work, you would need to preliminary add an Age field to the WP user entity.
 
 ## Filters
 Filter gives you the possibility to modify a set of parameters of a method call before it is sent to Gigya server. Gigya's WordPress plugin provide the following filters:
