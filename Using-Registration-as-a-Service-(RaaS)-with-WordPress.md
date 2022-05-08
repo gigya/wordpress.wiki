@@ -55,7 +55,7 @@ If you are already using WordPress user management, you will need to migrate you
         - Select the **Required** checkbox (see screenshot below). A red asterisk should appear next to the **Email** label to mark it as a required field.
         - Click the **Save** button and close the **UI Builder** window.
 
-        > <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window.jpg">
+        > <img src="https://dev.gigyademo.com/images/github/wordpress/Click the Save button and close the UI Builder window..jpg">
 
     - **Optional (recommended) - add a required and unique username field to RaaS**:
     
