@@ -38,8 +38,8 @@ If you are already using WordPress user management, you will need to migrate you
         Since WordPress requires a unique email per account, clicking this link would lead to an error, because it allows creating a second account with the same email.
 
         - Go to the [Screen-sets](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2F%23%2F%3Aip%2F%3Aapi%2Fuser-interfacing%2Fscreen-sets-app) page in the Gigya console.
-        - Locate the Default-LinkAccounts screen-set and click its UI Builder link.
-        - In the UI Builder window's Screens list (on the left), select the Link Account screen.
+        - Locate the **Default-LinkAccounts** screen-set and click its UI Builder link.
+        - In the UI Builder window's **Screens** list (on the left), select the **Link Account** screen.
         - Locate the **To create new account**, click here at the bottom of the screen (see screenshot below), and erase it by clicking the **X** next to it.
         - Click the **Save** button.
 
@@ -86,7 +86,7 @@ You will see the RaaS Login screen:
 
 > <img src="https://dev.gigyademo.com/images/github/wordpress/You will see the RaaS Login screen.png">
 
-To further customize your RaaS implementation, please refer to [Registration-as-a-Service] settings and [Advanced Customization].
+To further customize your RaaS implementation, please refer to [Registration-as-a-Service settings] and [Advanced Customization].
 
 # Customizing Your RaaS Implementation
 
