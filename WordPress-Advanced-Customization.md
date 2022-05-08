@@ -41,7 +41,7 @@ Filters give you the possibility to modify a set of parameters of a method call 
 | ---- | ---- | ---- |
 | gigya_login_params | $params | Allows you to modify the [Wordpress + Social Login](#Social-Widgets) settings and add additional parameters that are supported by the [socialize.showLoginUI](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417916f470b21014bbc5a10ce4041860.html?) API method. |
 | gigya_raas_params | $params | Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method. |
-| gigya_feed_params | $params | Allows you to modify the Wordpress + Social Login settings and add additional parameters that are supported by the socialize.showLoginUI API method. |
+| gigya_feed_params |  | Deprecated. |
 
 ## Code Example
 In the following example, we use the "gigya_gamification_params" filter to add a custom Gamification challenge:
