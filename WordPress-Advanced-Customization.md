@@ -8,20 +8,10 @@ Gigya's WordPress plugin provide the following actions:
 
 | Action Name |	Parameters | Description |
 | ---- | ---- | ---- |
-| gigya_after_raas_login |  <ul><li>$gigya_account - Gigya’s account object.</li><li>$wp_user - WP user object</li></ul> | Action after RaaS login.<br />Among other this action allows you to Map Profile Fields from RaaS to WordPress. |
-
-gigya_after_social_login	
-$gigya_user- Gigya’s user object.
-$wp_user - WP user object
-Action after Social Login.
-gigya_before_raas_register	
-$name - user's name
-$email - user's email
-Action before RaaS register new user to WP. Provides you with a way to add extra validation just before registering new user.
-gigya_before_social_register	
-$name - user's name
-$email - user's email
-Action before Social Login register new user to WP. Provides you with a way to add extra validation just before registering new user
+| gigya_after_raas_login |  <ul><li>$gigya_account- Gigya’s account object.</li><li>$wp_user - WP user object</li></ul> | Action after RaaS login.<br />Among other this action allows you to Map Profile Fields from RaaS to WordPress. |
+| gigya_after_social_login |  <ul><li>$gigya_user- Gigya’s user object.</li><li>$wp_user - WP user object</li></ul> | Action after Social Login. |
+| gigya_before_raas_register |  <ul><li>$name - user's name</li><li>$email - user's email</li></ul> | Action before RaaS register new user to WP. Provides you with a way to add extra validation just before registering new user. |
+| gigya_before_social_register |  <ul><li>$name - user's name</li><li>$email - user's email</li></ul> | Action before Social Login register new user to WP. Provides you with a way to add extra validation just before registering new user. |
 
 ## Code Example
 In the following example, we use the "gigya_after_raas_login" action to update the age field from RaaS Profile object into WordPress's user entity. The update will occur each time the user logs-in to the site:
