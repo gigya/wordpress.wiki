@@ -13,7 +13,9 @@ If you are already using WordPress user management, you will need to migrate you
 
 ## Gigya Configuration
 
-- **Make sure that RaaS is enabled for your site:** RaaS is a premium package that requires separate activation. If it is not part of your site package, please contact your Gigya Customer Engagement Executive.
+- **Make sure that RaaS is enabled for your site:** 
+
+    RaaS is a premium package that requires separate activation. If it is not part of your site package, please contact your Gigya Customer Engagement Executive.
 
 - **Set Email to be the Primary User Identifier:**
 
@@ -78,7 +80,7 @@ If you are already using WordPress user management, you will need to migrate you
 
 To test your screen-set settings, go to your front-end site, find the WordPress default **Meta** block, and click the **Login** link. This link should pop up the RaaS login screen.
 
-In addition, a RaaS screen-set replaces WordPress's default login UI at **/wp-login.php**. When you go to **/wp-login.php**,instead of seeing WordPress default Login UI:
+In addition, a RaaS screen-set replaces WordPress's default login UI at **/wp-login.php**. When you go to **/wp-login.php**, instead of seeing WordPress default Login UI:
 
 > <img src="https://dev.gigyademo.com/images/github/wordpress/In addition, a RaaS screen-set replaces.png">
 
@@ -86,7 +88,7 @@ You will see the RaaS Login screen:
 
 > <img src="https://dev.gigyademo.com/images/github/wordpress/You will see the RaaS Login screen.png">
 
-To further customize your RaaS implementation, please refer to [Registration-as-a-Service settings] and [Advanced Customization].
+To further customize your RaaS implementation, please refer to [Registration-as-a-Service settings](#Setup-and-Configuration) and [Advanced Customization](#Advanced-Customization).
 
 # Customizing Your RaaS Implementation
 
