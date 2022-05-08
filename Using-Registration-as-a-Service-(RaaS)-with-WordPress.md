@@ -190,7 +190,7 @@ To use the widget:
 
     - The widget is added to the location you chose and a settings box is displayed. You can enter a **Title** for the link and/or choose **Override** to specify a custom height and width for the widget.
 
-> <img src="https://dev.gigyademo.com/images/github/wordpress/The widget is added to the location.jpg">
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/The widget is added to the location.jpg">
 
 For details about the other widgets provided by the Gigya plugin, see [Adding the Gigya Widgets to Your Site](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).
 
