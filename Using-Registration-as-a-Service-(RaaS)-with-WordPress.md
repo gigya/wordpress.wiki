@@ -65,7 +65,7 @@ If you are already using WordPress user management, you will need to migrate you
 
 - The Gigya WordPress plugin must be [installed](#).
 - Your site's Gigya API keys must be entered in the Gigya plugin's [Global Settings](#) tab.
-- Go to the Gigya plugin's [User Management Settings]() tab, select the Registration-as-a-Service radio button.
+- Go to the Gigya plugin's [User Management Settings]() tab, select the **Registration-as-a-Service** radio button.
 
     **Note:** 
     Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the [Screen-Sets](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/416fc0d470b21014bbc5a10ce4041860.html) page in the Gigya console.**
