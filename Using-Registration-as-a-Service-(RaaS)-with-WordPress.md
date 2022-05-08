@@ -29,7 +29,7 @@ If you are already using WordPress user management, you will need to migrate you
         If your site was created before Feb 2015, [upgrade your screen-sets in the Gigya console](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4150730070b21014bbc5a10ce4041860.html?).**
 
     4. Select the **Enable retrieving email addresses permission** in the [Permissions](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com%2FSite%2Fpartners%2FSettings.aspx%23cmd%253DSettings.Permissions) page in the console:
-    This permission is required in order to get the user's email as he registers using a social network. This permission is not checked by default.
+    This permission is required in order to get the user's email as they register using a social network. This permission is not checked by default.
 
         <img src="https://dev.gigyademo.com/images/github/wordpress/This permission is required in order to get.jpg">
 
