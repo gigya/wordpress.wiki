@@ -111,7 +111,7 @@ Here you can set which screens the GConnector will use for the associated action
 
 - **Mapping Gigya User Fields to WordPress Fields:**
 
-    See full explanation in *Mapping Additional Profile Fields from RaaS to WordPress* below.
+    See full explanation in [Mapping Additional Profile Fields from RaaS to WordPress](#Mapping-Additional-Profile-Fields-from-RaaS-to-WordPress) below.
 
 - **Admin Login Roles:**
     
@@ -225,7 +225,7 @@ The RaaS-related shortcodes are:
 
 These shortcodes will not work if the RaaS plugin is disabled in the Dashboard.
 
-For details about the other shortcodes provided by the Gigya plugin, see [Using Gigya's WordPress Shortcodes](#).
+For details about the other shortcodes provided by the Gigya plugin, see [Using Gigya's WordPress Shortcodes](#Using-the-Gigya-RaaS-Shortcodes).
 
 # Adding a Unique Required Username Field to the RaaS Registration Flow
 
