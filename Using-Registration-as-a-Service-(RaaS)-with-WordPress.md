@@ -23,7 +23,7 @@ If you are already using WordPress user management you will need to migrate your
     2. Set **Login Identifier** to **Email**. This will make sure that Email is your site's unique login identifier.
     3. Set **Link Accounts Support** to **All identities**. This ensures email uniqueness: if any account in the system uses an email address that has been entered by the user as a login identifier, the user is prompted to link the social network to that account.
 
-        <img src="https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png">
+        > <img src="https://dev.gigyademo.com/images/github/wordpress/If your site was created before Feb 2015.png">
     
         **Note: 
         If your site was created before Feb 2015, upgrade your screen-sets in the Gigya console.**
