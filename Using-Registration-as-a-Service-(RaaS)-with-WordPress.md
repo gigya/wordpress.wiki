@@ -178,17 +178,17 @@ Enabling RaaS in your WordPress site enables the **RaaSwidget**, which you can u
 
 To use the widget:
 
-- Go to **Appearance > Widgets**. If RaaS is enabled, the RaaS widget should be listed along with the other Gigya widgets.
+1. Go to **Appearance > Widgets**. If RaaS is enabled, the RaaS widget should be listed along with the other Gigya widgets.
 
-> <img src="https://dev.gigyademo.com/images/github/wordpress/Go to Appearance.jpg">
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/Go to Appearance.jpg">
 
-- Click the **Gigya RaaS** widget.
+2. Click the **Gigya RaaS** widget.
 
-- Select the location of the widget in the page and click the **Add Widget** button.
+3. Select the location of the widget in the page and click the **Add Widget** button.
 
     > <img src="https://dev.gigyademo.com/images/github/wordpress/Select the location of the widget.jpg">
 
-    - The widget is added to the location you chose and a settings box is displayed. You can enter a **Title** for the link and/or choose **Override** to specify a custom height and width for the widget.
+4. The widget is added to the location you chose and a settings box is displayed. You can enter a **Title** for the link and/or choose **Override** to specify a custom height and width for the widget.
 
     > <img src="https://dev.gigyademo.com/images/github/wordpress/The widget is added to the location.jpg">
 
