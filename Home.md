@@ -10,7 +10,7 @@ Gigya's WordPress GConnector is compatible with:
 - WordPress versions 4.2.0 – 5.4.2  
 - PHP versions 7.0 – 7.4.3  
 
-To view the version of your Gigya WordPress plugin, go to the WordPress Admin Panel and select Gigya > Global Settings.  
+To view the version of your Gigya WordPress plugin, go to the WordPress Admin Panel and select **Gigya > Global Settings**.  
 
 View update details on the latest and earlier versions in our [Change Log](https://github.com/gigya/wordpress/wiki/Change-Log).
 
@@ -18,9 +18,9 @@ View update details on the latest and earlier versions in our [Change Log](https
 ## Customer Identity Management  
 The SAP Customer Data Cloud GConnector provides two main customer identity management packages:
 
-## Registration-as-a-Service (RaaS)
+- **Registration-as-a-Service (RaaS)**
 An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options, see [Customer Identity](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?).
-## Social Login
+- **Social Login**
 The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
 
 ## Administration & Configuration
@@ -29,14 +29,15 @@ All features and user interfaces are fully configurable, require little time to 
 # Implementing the Gigya Plugin in Your Site
 Implementation of the Gigya plugin follows three stages:  
   
-## Installing the Gigya Plugin for WordPress
-Installing Gigya's WordPress plugin is easy and does not require any programming skills.  
-**If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
+- **Installing the Gigya Plugin for WordPress**
+Installing Gigya's WordPress plugin is easy and does not require any programming skills. 
+ 
+    **If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
 
-## Gigya Plugin and Widget Configuration
+- **Gigya Plugin and Widget Configuration**
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
   
-## Adding the Gigya Widgets
+- **Adding the Gigya Widgets**
 As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may use [Gigya's WordPress Shortcodes](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?) for embedding Gigya widgets in your site with greater degree of flexibility.  
   
 For compatibility with multi-site WordPress installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).  
@@ -74,46 +75,46 @@ You should see your new plugin listed:  <img src="https://dev.gigyademo.com/imag
     In the sidebar, you should now see a "Gigya" item.  
   
 ## RaaS
-Implementing Gigya's Registration-as-a-Service (RaaS) requires additional preparation. See Using RaaS with WordPress for implementation instructions and other important information.  
+Implementing Gigya's **Registration-as-a-Service (RaaS)** requires additional preparation. See [Using RaaS with WordPress](#Using-RaaS-with-WordPress) for implementation instructions and other important information.  
   
 ## Roles and Permissions
-Access to the Gigya Secret Key is limited for security reasons. By default, the Secret Key can only be edited and viewed by network admins (in a multi-site installation) or admins (in a single-site installation). Any other users of the page, including site admins in a multi-site installation, cannot see or edit the Secret Key.  
+Access to the Gigya Secret Key is limited for security reasons. By default, the Secret Key can only be edited and viewed by **network admins** (in a multi-site installation) or **admins** (in a single-site installation). Any other users of the page, including site admins in a multi-site installation, cannot see or edit the Secret Key.  
   
 If you edit WordPress permissions or create your own user roles (using one of the available third-party plugins), you may change these settings. The installation of the Gigya plugin adds two WordPress permissions to the system. You may grant them to any user role and assign that role to users as needed:  
 * **edit_gigya** – gives general access to Gigya plugin options
 * **edit_gigya_secret** – gives access to the Gigya Secret Key  
   
-# Installing the User Deletion Module
-1. Download the Gigya - User Deletion plugin from here: Gigya Developer Downloads LINK.  
-2. Unpack and upload the folder to the the /wp-content/plugins/ directory on your website.  
-3. Go to the Plugins tab in the WordPress administration panel, find the Gigya - User Deletion plugin and click Activate.  
+## Installing the User Deletion Module
+1. Download the **Gigya - User Deletion** plugin from here: Gigya Developer Downloads LINK.  
+2. Unpack and upload the folder to the the **/wp-content/plugins/** directory on your website.  
+3. Go to the Plugins tab in the WordPress administration panel, find the **Gigya - User Deletion** plugin and click **Activate**.  
 4. For configuration instructions, see below.  
   
 # UID-Based Sync
-Data sync between Gigya and Wordpress is based on Gigya's UID. This way, user information is independent of any input provided by the user (such as name or email), and passed consistently between systems, so as to provide a seamless integration and improve the users' experience. The UID field is created automatically in Wordpress when installing the GConnector. When configuring Gigya for CMS integrations, the email is always the login identifier (included in the loginID). Following is a flow that describes the logic:  
+Data sync between Gigya and Wordpress is based on Gigya's UID. This way, user information is independent of any input provided by the user (such as name or email), and passed consistently between systems, so as to provide a seamless integration and improve the users' experience. The UID field is created automatically in Wordpress when installing the GConnector. When configuring Gigya for CMS integrations, the email is always the login identifier (included in the **loginID**). Following is a flow that describes the logic:  
 MISSING IMAGE  
   
-**Gigya's GConnector for Wordpress =< version 5.2.x requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.**  
+**Caution: Gigya's GConnector for Wordpress **=< version 5.2.x** requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.**  
   
-**Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.**  
+    **Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.**  
   
-**When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:**  
-**1. Backup your user database.**  
-**2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.**  
-**3. Install the new GConnector for Wordpress.**  
+    **When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:**  
+    **1. Backup your user database.**  
+    **2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.**  
+    **3. Install the new GConnector for Wordpress.**  
   
 # Gigya Plugin Configuration
-After the Gigya WordPress plugin has been installed, both the plugin and widgets can be configured through the WordPress Admin Panel under the Gigya entry.  
+After the Gigya WordPress plugin has been installed, both the plugin and widgets can be configured through the **WordPress Admin Panel** under the **Gigya** entry.  
   
 Under **Gigya** you will find the following tabs, which configure global Gigya settings, such as which social networks to use:  
 
-1. Global Settings: Global Settings are general settings affecting all the widgets.  
-2. User Management Settings: Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
+1. **Global Settings:** Global Settings are general settings affecting all the widgets.  
+2. **User Management Settings:** Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
   
-Widgets are added from the **Appearance** option in the **WordPress Admin Panel**. Additional options, such as the widget's title in your site, are set when adding the widget. For instructions on adding widgets, see Attaching Gigya's WordPress Widgets.
+Widgets are added from the **Appearance** option in the **WordPress Admin Panel**. Additional options, such as the widget's title in your site, are set when adding the widget. For instructions on adding widgets, see [Attaching Gigya's WordPress Widgets](#Attaching-Gigya's-WordPress-Widgets).
   
 ## Advanced Extension Customization
-If you wish to extend or override the Gigya functionality using the WordPress "hooks" methodology, learn more here.  
+If you wish to extend or override the Gigya functionality using the WordPress "hooks" methodology, learn more [here](#Advanced-Customization).  
   
 ## Global Settings
 The settings in this section define basic configurations of the Gigya integration on your WordPress site.  
@@ -122,43 +123,43 @@ The settings in this section define basic configurations of the Gigya integratio
   
 | Field | Default | Description |
 | ----- | ------- | ----------- |
-|Gigya API Key | TBD | The API key for your site domain that was generated for you in the Gigya site (see Site Setup). This is copied by clicking the site API key in Gigya's Console. |
-|Gigya User Key | TBD | The Gigya application key or user key. For more information, see Signing Requests to SAP Customer Data Cloud. |
+|Gigya API Key | TBD | The API key for your site domain that was generated for you in the Gigya site (see Site Setup). This is copied by clicking the site API key in [Gigya's Console](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fconsole.gigya.com). |
+|Gigya User Key | TBD | The Gigya application key or user key. For more information, see [Signing Requests to SAP Customer Data Cloud](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171989070b21014bbc5a10ce4041860.html?). |
 |User Key secret / Private Key secret | N/A | Defines whether to use the secret associated with the userKey, or the private RSA Async key.|
-|Gigya Secret Key / Async Private Key | TBD | The Gigya application secret or user secret. For more information, see Signing Requests to SAP Customer Data Cloud. Be sure to enter the correct key as defined in the previous radio button selection. See Signing Requests to SAP Customer Data Cloud for more information.|
+|Gigya Secret Key / Async Private Key | TBD | The Gigya application secret or user secret. For more information, see [Signing Requests to SAP Customer Data Cloud](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4171989070b21014bbc5a10ce4041860.html?). Be sure to enter the correct key as defined in the previous radio button selection. |
 |Data Center | US Data Center | The location of the data center associated with your Gigya account. Default is 'US', however if you are using a different one (e.g Europe) change it here. Options are: **US Data Center** – United states (default option); **EU Data Center** – Europe; **AU Data Center** – Australia; **Other** - For using a custom Data Center. When selecting the **Other** option, you will be prompted to enter the name of your data center. Add the prefix of the data center URL (e.g. the URL for the European data center is eu1.gigya.com, therefore the prefix for it will be 'eu1'). The name is an acronym that represents the data center you will be using. If you are not sure, contact your Customer Data Cloud Implementation Consultant to receive the name of your data center. This option is meant to support data centers that are added between versions.|
-|List of Providers | * | The default asterisk (*) setting denotes all available providers. To include only specific providers, type a comma-separated list of the providers. For the full list of available providers, refer to the global configuration object page.|
-|Language | English | The language in which Gigya screens and features will be displayed. <i>If your desired language is not in the list, it can be manually added under Additional Parameters, below. For a list of supported language codes, see Advanced Customizations and Localization.</i> |
-|Additional Parameters (advanced) | (no default) | This box enables you to specify configuration options beyond those available in the fields above. For details, see Additional Parameters (advanced), below. For the list of available configuration options, refer to the Global Conf page. <i><b>Technical note:<b> The Global Configuration automatically fulfills the Gigya requirement to insert a Global Conf block of code in the header section of any page of your website that has a Gigya block in the page body (the block calls the main Gigya Web SDK and initializes the Gigya API. The configuration is passed as an object to the script call).</i> |
-|Enable Google Social Analytics | No | Select to enable the Google Social Analytics plugin. For details, refer to the Third-Party Analytics Integration page. |
-|Enable Gigya debug log | No | Select to enable the Gigya Plugin debug log. When checked, the plugin logs all Gigya's requests and responses into Wordpress's logging system. Learn more about configuring the logging system in WordPress. |  
+|List of Providers | * | The default asterisk (*) setting denotes all available providers. To include only specific providers, type a comma-separated list of the providers. For the full list of available providers, refer to the [global configuration object](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?) page.|
+|Language | English | The language in which Gigya screens and features will be displayed. <i>If your desired language is not in the list, it can be manually added under Additional Parameters, below. For a list of supported language codes, see [Advanced Customizations and Localization](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141d83470b21014bbc5a10ce4041860.html?).</i> |
+|Additional Parameters (advanced) | (no default) | This box enables you to specify configuration options beyond those available in the fields above. For details, see Additional Parameters (advanced), below. For the list of available configuration options, refer to the [Global Conf](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?) page. <i><b>Technical note:<b> The Global Configuration automatically fulfills the Gigya requirement to insert a Global Conf block of code in the header section of any page of your website that has a Gigya block in the page body (the block calls the main Gigya Web SDK and initializes the Gigya API. The configuration is passed as an object to the script call).</i> |
+|Enable Google Social Analytics | No | Select to enable the Google Social Analytics plugin. For details, refer to the [Third-Party Analytics Integration](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/3deb2e7b8a7a4c8a856ef6f83402d51c.html?) page. |
+|Enable Gigya debug log | No | Select to enable the Gigya Plugin debug log. When checked, the plugin logs all Gigya's requests and responses into Wordpress's logging system. Learn more about [configuring the logging system in WordPress](https://codex.wordpress.org/Editing_wp-config.php#Configure_Error_Logging). |  
   
 Remember to click the "Save Changes" button before continuing.
   
 ## Additional Parameters (advanced)
-Most of the Gigya settings tabs include an Additional Parameters (advanced) box. These boxes enable you to specify configuration options beyond those available in the other fields for that tab.  
+Most of the Gigya settings tabs include an **Additional Parameters (advanced)** box. These boxes enable you to specify configuration options beyond those available in the other fields for that tab.  
   
-Additional parameters must be entered in "JavaScript Object Notation" (JSON) format. The required format is `{"key1":"value1","key2":"value2", ..., "keyN":"valueN"}` where "key" represents the name of the API method field and "value" is the value you are passing to it.  
+Additional parameters must be entered in "JavaScript Object Notation" ([JSON](https://help.sap.com/docs/link-disclaimer?site=http%3A%2F%2Fwww.json.org%2F)) format. The required format is `{"key1":"value1","key2":"value2", ..., "keyN":"valueN"}` where "key" represents the name of the API method field and "value" is the value you are passing to it.  
   
-For example, the following use of JSON sets values for the Global Conf object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired"}`  
+For example, the following use of JSON sets values for the [Global Conf](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/415942c570b21014bbc5a10ce4041860.html?) object's enabledProviders and ShortURLs fields: `{"enabledProviders":"facebook, twitter", "shortURLs":"whenRequired"}`  
   
 <img src="https://dev.gigyademo.com/images/github/wordpress/for example the following use of JSON.jpg" />  
   
 * <i>The Additional Parameters in all sections override existing configurations and must be used carefully.</i>  
-* <i>The Additional Parameters   cannot include events. or hooks.</i>  
+* <i>The Additional Parameters cannot include events or hooks.</i>  
   
 ## User Management Settings
 The settings in this section configure the user registration and management (RaaS and Login) widgets.  
   
 There are three basic options, and the settings displayed vary depending on the option you select:  
-* WordPress only – This (default) option disables Gigya's login and Gigya's user management. The Widgets remain available.
-* WordPress + Social Login – This option enables Gigya's social login, allowing users to login to your site using their social networks and enabling the Login widget. User management is handled by WordPress.
-* Registration-as-a-Service – This option enables both Gigya's social login and Gigya's user management, giving you extended data and control over your site users and enabling the RaaS widget.  
+- **WordPress only** – This (default) option disables Gigya's login and Gigya's user management. The Widgets remain available.
+- **WordPress + Social Login** – This option enables Gigya's social login, allowing users to login to your site using their social networks and enabling the Login widget. User management is handled by WordPress.
+- **Registration-as-a-Service** – This option enables both Gigya's social login and Gigya's user management, giving you extended data and control over your site users and enabling the RaaS widget.  
   
-<img src="https://dev.gigyademo.com/images/github/wordpress/Registration as a service.jpg" />  
+    <img src="https://dev.gigyademo.com/images/github/wordpress/Registration as a service.jpg" />  
   
 ## WordPress + Social Login
-If you choose to enable Gigya's social login without Gigya's registration-as-a-service, the the following User Management Settings are displayed:  
+If you choose to enable Gigya's social login without Gigya's registration-as-a-service, the following User Management Settings are displayed:  
   
 |Field|Default|Description|
 |-----|-------|-----------|
