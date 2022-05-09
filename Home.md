@@ -533,12 +533,12 @@ Gigya provides the following shortcodes for your site:
 * [gigya-social-login] – shows the Social Login widget.  
 * [gigya-raas-login] – shows a RaaS login/registration widget. The widget shows two links, each pops-up the corresponding RaaS's Login/Registration screens.  
   
-> <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-login].png" />    
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-login].png" />    
   
   When the user is logged-in the widget disappears. This shortcode doesn't accept parameters, you may customize it through CSS.  
 * [gigya-raas-profile] – shows a RaaS profile widget. The widget shows the user's avatar and name, and a "LogOut" link for logging out. The name is a link, clicking it pop-up RaaS's Update Profile screen-set.  
   
-> <img src=" <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-profile].png" />   
+    > <img src="https://dev.gigyademo.com/images/github/wordpress/[gigya-raas-profile].png" />   
   
   When the user is logged-out the widget disappears. This shortcode doesn't accept parameters, you may customize it through CSS.  
 * [gigya-share-bar] – DEPRECATED.  
