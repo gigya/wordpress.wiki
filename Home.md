@@ -280,10 +280,10 @@ Example:
 ## Field Mapping UI
 You can also add field mapping via the UI:  
   
-<img src="https://dev.gigyademo.com/images/github/you can also add field mapping.png" />  
+<img src="https://dev.gigyademo.com/images/github/wordpress/you can also add field mapping.png" />  
   
 ### Using Hooks for Advanced Field Mapping
-Before a field value from Gigya is saved to WordPress it can be modified by using a custom event. This allows you to customize your field mapping even further and to deal with complex object fields and/or fields that require reformatting.  
+Before a field value from Gigya is saved to WordPress, it can be modified using a custom event. This allows you to customize your field mapping even further, and to deal with complex object fields, and/or fields that require reformatting.  
   
 <img src="https://dev.gigyademo.com/images/github/wordpress/Before%20a%20field%20value%20from%20Gigya%20is%20saved.png" />  
   
