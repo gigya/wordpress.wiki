@@ -78,23 +78,23 @@ Version 5.2.2
 - RaaS: updated to new screensets  
 - Support Follow Bar in administration  
 ## Version 5.0
-- The Plugin has been rewritten, providing improved architecture, administration and security. To upgrade from the previous section - please refer to Upgrading the Gigya WordPress Plugin from version 4.x to 5.x guide.  
-- Gigya's Customer Identity Integration  
+- The Plugin has been rewritten, providing improved architecture, administration and security. To upgrade from the previous section - please refer to [Upgrading the Gigya WordPress Plugin from version 4.x to 5.x](#Upgrading-to-Version-5.7.x) guide.  
+- Gigya's [Customer Identity](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?) Integration.  
 - Gigya's R&R  
 - Added SEO support in the Comments and Rating&Reviews plugins, meaning the comments/reviews content is searchable by the main search engines.
 - All Gigya social plugins are provides as WP widgets that can be placed anywhere on your site.  
 ## Version 4.0
-- Gigya's Reactions bar  
-- Gigya's Loyalty - Gamification and User Behavior  
+- Gigya's Reactions bar. 
+- Gigya's Loyalty - Gamification and User Behavior.  
 - Gigya's Activity Feed (Deprecated as of February 6th, 2017).  
-- Upgraded Comments plugin (to version 2)>  
-- Support connecting to an alternative data centers (e.g. Europe data center)  
-- Improved administration  
-- Integrated Google Analytics  
-- Gigya debug log  
+- Upgraded Comments plugin (to version 2)>.  
+- Support connecting to an alternative data centers (e.g. Europe data center).  
+- Improved administration.  
+- Integrated Google Analytics.  
+- Gigya debug log.  
 ## Version 3.0.5
-- Security update  
-- Bug fixes  
+- Security update.  
+- Bug fixes.  
 ## Version 3.0
 - Option to choose the position of the share bar plugin.  
 - Improve the integration of Gigya comments with the Wordpress comments.  
@@ -103,13 +103,13 @@ Version 5.2.2
 - Support Gigya Login widget as a shortcode - enables site owners to embed the Login widget anywhere on the site template without a sidebar.  
 - Bug fixes  
 ## Version 2.0.6
-- Gigya's Comments plugin  
-- Bug fixes  
+- Gigya's Comments plugin.  
+- Bug fixes.  
 ## Version 2.0.5
-- Support Wordpress networks  
-- New customized Share bar including Facebook like button and Google+1.  
-- Bug fixes  
-- User Deletion Change Log  
+- Support Wordpress networks.  
+- New customized Share bar, including Facebook **Like** button, and Google+1.  
+- Bug fixes.  
+- User Deletion Change Log.  
   
 ## User Deletion Version 1.2 - May 21, 2018
 User deletion module, installed separately from the core WordPress module, is now available.  
