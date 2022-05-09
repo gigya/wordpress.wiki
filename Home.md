@@ -109,9 +109,8 @@ MISSING IMAGE
 After the Gigya WordPress plugin has been installed, both the plugin and widgets can be configured through the **WordPress Admin Panel** under the **Gigya** entry.  
   
 Under **Gigya** you will find the following tabs, which configure global Gigya settings, such as which social networks to use:  
-
-1. **Global Settings:** Global Settings are general settings affecting all the widgets.  
-2. **User Management Settings:** Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
+- **Global Settings:** Global Settings are general settings affecting all the widgets.  
+- **User Management Settings:** Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
   
 Widgets are added from the **Appearance** option in the **WordPress Admin Panel**. Additional options, such as the widget's title in your site, are set when adding the widget. For instructions on adding widgets, see [Attaching Gigya's WordPress Widgets](#Attaching-Gigya's-WordPress-Widgets).
   
