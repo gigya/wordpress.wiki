@@ -4,7 +4,10 @@ This page outlines the changes in new releases of the Gigya WordPress GConnector
 The User Deletion module for use with the Gigya WordPress GConnector was released as a separate installation on May 21, 2018. Click here for the [User Deletion Change Log](#User-Deletion-Change-Log).  
   
 ## Version 6.0 - July 21, 2020  
-- Update - Added support for Application Keys using RSA Private keys. (Note you can not yet use RSA keys with Dynamic Sessions).  
+- Update - Added support for Application Keys using RSA Private keys. (Note you cannot yet use RSA keys with Dynamic Sessions.) 
+- Dropped PHP 5.x support (!)
+- It is now necessary to require SAP CDC's PHP SDK as a Composer dependency (!)
+- Added a Composer file to the plugin for easier installations. The plugin now requires an external dependency.
 ## Version 5.11 - April 6, 2020  
 - Update - It is now possible to separately configure the session settings for Remember Me.  
 - Fixed - An issue in the REST API extension.  
