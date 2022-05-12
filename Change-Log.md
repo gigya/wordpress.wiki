@@ -3,8 +3,25 @@ This page outlines the changes in new releases of the Gigya WordPress GConnector
   
 The User Deletion module for use with the Gigya WordPress GConnector was released as a separate installation on May 21, 2018. Click here for the [User Deletion Change Log](#User-Deletion-Change-Log).  
   
-
-
+Version 6.5.0 (**Latest**):
+- Changed package name to gigya/gigya-wordpress (!) for more practical automated installation.
+- Graceful failure when Composer dependencies have not been installed.
+# Version 6.4.0:
+- It is now possible to control internal SAP CDC plugin logging, regardless of the debug level set in WordPress. Logs are written to a separate internal log file.
+# Version 6.3.0:
+- Improved validation in the field mapping configuration, so that it is now possible to catch non-existent fields and other issues at the configuration stage.
+- Fixed an issue where actions added by the plugin could not be overridden.
+- Fixed a possible login issue when using private/public key pair authentication.
+# Version 6.2.0:
+- Added a report that can be generated to find out which users are not synchronized between WordPress and SAP CDC.
+- Added a configuration option for user verification by UID only (recommended).
+- Fixed an issue when the Override WordPress Link option was unchecked.
+# Version 6.1.1:
+- Updated CN data center host name.
+- Fixed possible PHP notices/warnings in the admin UI.
+# Version 6.1.0:
+- Removed social features deprecated in SAP CDC, such as comments, game mechanics, share UI, etc.
+    **If you are still using these features, they will stop working even in prior versions of the plugin!** Please contact SAP CDC support for more information.
 Version 6.0.3:
 - Fixed JavaScript loading from SAP CDN not under gigya.com domains.
 - SAP JavaScript is now only retrieved via HTTPS.
