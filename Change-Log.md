@@ -3,11 +3,25 @@ This page outlines the changes in new releases of the Gigya WordPress GConnector
   
 The User Deletion module for use with the Gigya WordPress GConnector was released as a separate installation on May 21, 2018. Click here for the [User Deletion Change Log](#User-Deletion-Change-Log).  
   
+
+
+Version 6.0.3:
+- Fixed JavaScript loading from SAP CDN not under gigya.com domains.
+- SAP JavaScript is now only retrieved via HTTPS.
+- Added a new way to install SAP CDC plugin with Composer (contrib. Alexisferat).
+# Version 6.0.2
+- Removed RSA private key format validation to allow additional PK formats supported by SAP CDC.
+# Version 6.0.1
+- Fixed a logout issue with dynamic session.
+- Changed all admin calls to SAP CDC to use HTTPS by default.
+- Added environment information to additional SAP CDC calls for better debugging.
 ## Version 6.0 - July 21, 2020  
 - Update - Added support for Application Keys using RSA Private keys. (Note you cannot yet use RSA keys with Dynamic Sessions.) 
 - Dropped PHP 5.x support (!)
 - It is now necessary to require SAP CDC's PHP SDK as a Composer dependency (!)
 - Added a Composer file to the plugin for easier installations. The plugin now requires an external dependency.
+## Version 5.11.1
+- Update: All admin calls to SAP CDC now use HTTPS by default.
 ## Version 5.11 - April 6, 2020  
 - Update - It is now possible to separately configure the session settings for Remember Me.  
 - Fixed - An issue in the REST API extension.  
@@ -38,7 +52,7 @@ The User Deletion module for use with the Gigya WordPress GConnector was release
 - Bug fixes  
 ## Version 5.7.2 - March 20, 2018
 - Full encryption of the secret key  
-    In order for the new version to work, you must re-enter your credentials (application key and secret)  
+   For the new version to work, you must re-enter your credentials (application key and secret)  
 - Removed Follow Bar  
 - Bug fixes  
 ## Version 5.6  
@@ -48,7 +62,7 @@ The User Deletion module for use with the Gigya WordPress GConnector was release
 - Bug fixes  
 ## Version 5.5
 - The GConnector authentication is now done using an application key and secret, rather than a partner secret, for security reasons.  
-    In order for the new version to work, you must change the existing credentials (partner secret) to new ones (application key and secret).  
+    For the new version to work, you must change the existing credentials (partner secret) to new ones (application key and secret).  
 - Custom field mapping: You can now flexibly map any Gigya field to a Wordpress field.  
 - Users are now synced between Gigya and Wordpress based on their Gigya UID, and not on their email addresses.  
 - If a duplicate user is detected, they are no longer deleted. Instead, an error is displayed.  
