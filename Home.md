@@ -32,7 +32,7 @@ Implementation of the Gigya plugin follows three stages:
 - **Installing the Gigya Plugin for WordPress**
 Installing Gigya's WordPress plugin is easy and does not require any programming skills. 
  
-    **If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
+    > **If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
 
 - **Gigya Plugin and Widget Configuration**
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
@@ -45,11 +45,11 @@ For compatibility with multi-site WordPress installations, see [Using the Gigya 
 For advanced users, we provide [Advanced Customization](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141c51470b21014bbc5a10ce4041860.html?) options for customizing the implementation through code using [Actions and Filters](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4141c51470b21014bbc5a10ce4041860.html?).  
 
 # Installing the SAP Customer Data Cloud GConnector for WordPress
-Note that there are two modules for WordPress  
+Note that there are two modules for WordPress:  
 * The core module  
 * The user deletion module.  
   
-<i>If you are not using the user deletion module, you should **not** install it</i>.  
+> If you are not using the user deletion module, you should **not** install it.  
 
 ## Downloading and Installing the Core Module
 **If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.**
@@ -60,7 +60,7 @@ Prior to installation:
 * You must have GIT installed.
 * You must have Composer installed (you can only install the GConnector via Composer).
   
-**For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).** 
+    > **For setting up the Gigya plugin for WordPress multi-site installations, see [Using the Gigya Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).** 
 
 Follow the installation steps below:
 
@@ -69,7 +69,9 @@ Follow the installation steps below:
 3. In your WordPress Administration Panel, click **Plugins** in the main menu.  
 You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/wordpress/you should see your first plugin listed.jpg" />  
   
-    If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again. 
+    > **Note**: 
+    > 
+    > If you don't see Gigya's plugin listed, try the following: check the "plugins" folder with your FTP program and see whether "Gigya" is located there. If not, upload the files again. If it is located there, delete the files and upload them again. 
   
 4. Click the Activate link below the "Gigya – Make Your Site Social" plugin title. The page should now show the Gigya plugin as active.  
     In the sidebar, you should now see a "Gigya" item.  
@@ -94,16 +96,16 @@ If you edit WordPress permissions or create your own user roles (using one of th
 Data sync between Gigya and Wordpress is based on Gigya's UID. This way, user information is independent of any input provided by the user (such as name or email), and passed consistently between systems, so as to provide a seamless integration and improve the users' experience. The UID field is created automatically in Wordpress when installing the GConnector. When configuring Gigya for CMS integrations, the email is always the login identifier (included in the **loginID**). Following is a flow that describes the logic:  
 MISSING IMAGE  
   
-**Caution:** 
-
-**Gigya's GConnector for Wordpress **=< version 5.2.x** requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.**  
-  
-**Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.**  
-  
-**When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:**  
-**1. Backup your user database.**  
-**2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users.**  
-**3. Install the new GConnector for Wordpress.**  
+> **Caution:** 
+>
+> Gigya's GConnector for Wordpress **=< version 5.2.x** requires all users to be synced using their Gigya UID (previously you could sync based upon email also). This means that all new installations or upgrades require users to be synced via their Gigya UID.  
+>  
+> Note that the UID is synced from the usermeta table, where the meta_key is gigya_uid.
+>  
+> When updating your site to use the latest Gigya GConnector for Wordpress, it is important to follow these steps:
+> 1. Backup your user database. 
+> 2. Make sure that the Gigya UID is updated in all of the existing user records, including backoffice users. 
+> 3. Install the new GConnector for Wordpress. 
   
 # Gigya Plugin Configuration
 After the Gigya WordPress plugin has been installed, both the plugin and widgets can be configured through the **WordPress Admin Panel** under the **Gigya** entry.  
@@ -146,8 +148,10 @@ For example, the following use of JSON sets values for the [Global Conf](https:/
   
 <img src="https://dev.gigyademo.com/images/github/wordpress/for example the following use of JSON.jpg" />  
   
-* <i>The Additional Parameters in all sections override existing configurations and must be used carefully.</i>  
-* <i>The Additional Parameters cannot include events or hooks.</i>  
+> **Note**: 
+>
+> The **Additional Parameters** in all sections override existing configurations and must be used carefully.<  
+> The **Additional Parameters** cannot include events or hooks.  
   
 ## User Management Settings
 The settings in this section configure the user registration and management (RaaS and Login) widgets.  
@@ -205,12 +209,16 @@ If you wish to mirror additional fields, such as custom-created fields, you can 
 If you choose to implement Gigya's full Registration-as-a-Service package, the following settings are displayed.  
   
 To implement RaaS, follow the instructions in the Using RaaS with WordPress page.  
-  
-<i>Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the Screen-Sets page in the Gigya console.  
-* If your Gigya RaaS was set up in the Gigya Console after 10/26/2015, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.  
-* If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.  
-  
-See Default Screen-Sets for more information.  
+
+> **Note:**
+>   
+> Make sure that the screen-set IDs defined in your integration's settings match the screen-set IDs defined for your site in the Screen-Sets page in the Gigya console.  
+>
+> - If your Gigya RaaS was set up in the Gigya Console after 10/26/2015, it is using new default screen-set names, which do not match the screen-set names used by this integration out-of-the-box. To set up your integration to use the correct screen-sets names, go to your integration settings and select Registration-as-a-Service settings. In the screen-set IDs table, copy the ID of every Web Screen-Set into the matching Mobile Screen-Set. For example, in the integration's default settings, the Registration/Login screen-sets are set to Default-RegistrationLogin and DefaultMobile-RegistrationLogin, for web and mobile, respectively. They should both say Default-RegistrationLogin.  
+>
+> - If your site was set up in the Gigya console before September 2014, it will be using older screen-set names.  
+>  
+> See Default Screen-Sets for more information.  
   
 |Field|Default|Description|
 |-----|-------|-----------|
@@ -349,9 +357,11 @@ Until browser closes: correlates to setting the sessionExpiration parameter to 0
 3. If you defined a fix or a sliding duration, specify the Duration (in seconds).  
 4. Save changes.  
   
-<i>Gigya recommends using dynamic sessions whenever inside an SSO group. For additional information, see Managing Session Expiration.  
-  
-To enable single-logout for a site group, see GConnector Single Logout In SSO Groups.</i>  
+> **Note:** 
+> 
+> Gigya recommends using dynamic sessions whenever inside an SSO group. For additional information, see [Managing Session Expiration](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4164ae5a70b21014bbc5a10ce4041860.html?).  
+>   
+> To enable single-logout for a site group, see [GConnector Single Logout In SSO Groups](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/4157e8c970b21014bbc5a10ce4041860.html?). 
   
 ## Share Settings
   
@@ -379,7 +389,9 @@ When users are deleted from the Gigya database, that information should be synce
 5. An email is sent, specifying the number of users deleted successfully (or marked as deleted), or the ones for which deletion failed.
 This guide assumes you have already set up an Amazon S3 bucket and have the credentials prepared, and have configured access to IdentitySync.  
   
-<i>The user deletion functionality is enabled in a separately installed module. For more information, see above.</i>  
+> **Note:** 
+> 
+> The user deletion functionality is enabled in a separately installed module. For more information, see [above](#Overview).  
   
 To configure user deletion:
   
