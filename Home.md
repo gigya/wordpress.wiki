@@ -32,7 +32,9 @@ Implementation of the Gigya plugin follows three stages:
 - **Installing the Gigya Plugin for WordPress**
 Installing Gigya's WordPress plugin is easy and does not require any programming skills. 
  
-    > **If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.**
+    > **Note:** 
+    >
+    > If you are using an older (4.x) version of the plugin, see [Upgrading the Gigya WordPress Plugin](https://github.com/gigya/wordpress/wiki/Change-Log#upgrading-to-version-57x) instead.
 
 - **Gigya Plugin and Widget Configuration**
 The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
@@ -49,7 +51,7 @@ Note that there are two modules for WordPress:
 * The core module  
 * The user deletion module.  
   
-> If you are not using the user deletion module, you should **not** install it.  
+> **Note:** If you are not using the user deletion module, you should **not** install it.  
 
 ## Downloading and Installing the Core Module
 **If you are already using an older (4.x) version of the plugin, see Upgrading the Gigya WordPress Plugin instead.**
