@@ -1,77 +1,17 @@
 # Description
-This page outlines the changes in new releases of the Gigya WordPress GConnector.  
+This page outlines the changes in the releases of the Gigya WordPress GConnector.  
   
-The User Deletion module for use with the Gigya WordPress GConnector was released as a separate installation on May 21, 2018. Click here for the [User Deletion Change Log](#User-Deletion-Change-Log).  
-  
-Version 6.5.0 (**Latest**):
-- Changed package name to gigya/gigya-wordpress (!) for more practical automated installation.
-- Graceful failure when Composer dependencies have not been installed.
-# Version 6.4.0:
-- It is now possible to control internal SAP CDC plugin logging, regardless of the debug level set in WordPress. Logs are written to a separate internal log file.
-# Version 6.3.0:
-- Improved validation in the field mapping configuration, so that it is now possible to catch non-existent fields and other issues at the configuration stage.
-- Fixed an issue where actions added by the plugin could not be overridden.
-- Fixed a possible login issue when using private/public key pair authentication.
-# Version 6.2.0:
-- Added a report that can be generated to find out which users are not synchronized between WordPress and SAP CDC.
-- Added a configuration option for user verification by UID only (recommended).
-- Fixed an issue when the Override WordPress Link option was unchecked.
-# Version 6.1.1:
-- Updated CN data center host name.
-- Fixed possible PHP notices/warnings in the admin UI.
-# Version 6.1.0:
-- Removed social features deprecated in SAP CDC, such as comments, game mechanics, share UI, etc.
-    **If you are still using these features, they will stop working even in prior versions of the plugin!** Please contact SAP CDC support for more information.
-Version 6.0.3:
-- Fixed JavaScript loading from SAP CDN not under gigya.com domains.
-- SAP JavaScript is now only retrieved via HTTPS.
-- Added a new way to install SAP CDC plugin with Composer (contrib. Alexisferat).
-# Version 6.0.2
-- Removed RSA private key format validation to allow additional PK formats supported by SAP CDC.
-# Version 6.0.1
-- Fixed a logout issue with dynamic session.
-- Changed all admin calls to SAP CDC to use HTTPS by default.
-- Added environment information to additional SAP CDC calls for better debugging.
-## Version 6.0 - July 21, 2020  
-- Update - Added support for Application Keys using RSA Private keys. (Note you cannot yet use RSA keys with Dynamic Sessions.) 
-- Dropped PHP 5.x support (!)
-- It is now necessary to require SAP CDC's PHP SDK as a Composer dependency (!)
-- Added a Composer file to the plugin for easier installations. The plugin now requires an external dependency.
-## Version 5.11.1
-- Update: All admin calls to SAP CDC now use HTTPS by default.
-## Version 5.11 - April 6, 2020  
-- Update - It is now possible to separately configure the session settings for Remember Me.  
-- Fixed - An issue in the REST API extension.  
-## Version 5.10 - February 18, 2020  
-- Update - Added validation to custom screen-sets. You now must select screen-sets from a drop-down list of available screen-sets instead of free-typing the name. This will resolve issues with attempting to use screen-sets that don't exist or are misspelled.  
-- Fixed - Resolved an incompatibility with PHP 5.x.  
-## Version 5.9 - September 8, 2019
-- Added the ability to sync data from Gigya to WordPress independent of any individual user action (offline sync).  
-- Updated UI to SAP guidelines.  
-- User Deletion Module - Updated to v1.2.1 and fixed a compatibility issue with PHP 5.x  
-## Version 5.8.1 - April 28, 2019
-- Added license information – Apache v2 license.  
-## Version 5.8 - April 11, 2019
-- Added the ability to use custom screen-sets, i.e., for supporting consent or subscription screens.  
-## Version 5.7.8 - March 25, 2019
-- Fixed an issue configuring the plugin caused by internal changes.  
-## Version 5.7.7 - October 29, 2018
-- Improved error handling in multisites.  
-- Fixed an issue with login to a child site in multisite setups.  
-## Version 5.7.6 - August 20, 2018
-- Fixed multiple issues with plugin configuration on multi-site (network) setups.  
-- Fixed edit user profile administrator page redirecting to the admin's own profile edit page.  
-## Version 5.7.5 - April 11, 2018
-- Fixed a bug that was causing Gigya logout to sometimes not complete.  
-## Version 5.7.4 - April 1, 2018
-- Bug fixes  
-## Version 5.7.3 - March 25, 2018
-- Bug fixes  
-## Version 5.7.2 - March 20, 2018
-- Full encryption of the secret key  
-   For the new version to work, you must re-enter your credentials (application key and secret)  
-- Removed Follow Bar  
-- Bug fixes  
+**The User Deletion module for use with the Gigya WordPress GConnector was released as a separate installation on May 21, 2018. Click here for the [User Deletion Change Log](#User-Deletion-Change-Log)**.  
+
+# Latest Version
+- For the latest version, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/wordpress/releases) page. 
+
+# Previous Versions
+- For the list of previous versions, with release notes and downloadable assets, see the [Releases](https://github.com/gigya/wordpress/releases) page. 
+
+# Historic Versions
+The below are historic versions, for which no downloadable assets currently exist. 
+
 ## Version 5.6  
 - Support for Gigya-led session management, including fixed and sliding user sessions  
 - Support for Russia and China data centers  
