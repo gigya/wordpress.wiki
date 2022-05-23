@@ -94,7 +94,7 @@ Customers who already use the Gigya plugin on a version lower than version 5.5 w
 
 Note that this is a significant upgrade incorporating changes in the settings and in the database.
 
-**Caution:
+⚠️: **Caution:
 *Before upgrading the Gigya plugin, you must make a backup copy of your WordPress database. We advise testing the upgrade in a development environment, rather than immediately running it in a production environment.***
 
 ## Transferring Existing Settings
