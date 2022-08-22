@@ -330,7 +330,11 @@ Enabling Registration-as-a-Service enables the RaaS widget. You do not have to u
   
 You can use the RaaS widget to customize the location, size and title of the login link. See below for an explanation of how to add the RaaS widget .  
   
-To access the WordPress dashboard after activating Gigya's RaaS enter `/wp-login.php?admin=true` after your site's URL, as in `http://<your-domain>/wp-login.php?admin=true`.  
+To access the WordPress dashboard after activating Gigya's RaaS enter `/wp-login.php?admin=true` after your site's URL, as in `http://<your-domain>/wp-login.php?admin=true`. 
+
+**Out of Sync Users** – Press the *Generate Report* button to create a set of .csv reports that will show you the extent of synchronization between users in Gigya vs. WordPress. The reports are: WordPress but no SAP CDC, SAP CDC but not WordPress, WordPress/SAP CDC non-matching UIDs. The check is run on a sample of up to 10,000 random users. The results provide a simpling, based on which you can gauge the extent of synchronization between the systems, and consider whether to modify your settings to improve it.   
+
+**Login Verification Mode** – Select whether to sync uses with WordPress based on UID (recommended option) or based on both UID and email. 
   
 ## Session Management
 Installations that implement RaaS can set up session management between Gigya and WordPress.  
