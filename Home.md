@@ -18,8 +18,8 @@ View update details on the latest and earlier versions in our [Change Log](https
 ## Customer Identity Management  
 The SAP Customer Data Cloud GConnector provides two main customer identity management packages:
 
-- **Registration-as-a-Service (RaaS)** - An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options, see [Customer Identity](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?).
-- **Social Login** - The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
+- *Registration-as-a-Service (RaaS)* - An end-to-end user management system package. This platform offers a comprehensive cloud-based user registration system that supports login by social networks while allowing sites to maintain a unified user database for both social and traditional site authentication. For additional information and advanced implementation options, see [Customer Identity](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/414f36ba70b21014bbc5a10ce4041860.html?).
+- *Social Login* - The Gigya plugin can be used as an external authentication system, allowing users to sign up to your site using their social networks. As with standard WordPress registration, new WordPress user accounts will be created in the process.
 
 ## Administration & Configuration
 All features and user interfaces are fully configurable, require little time to install, and can be controlled from the WordPress dashboard.
