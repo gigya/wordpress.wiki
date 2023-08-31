@@ -3,8 +3,6 @@
 * [**Version  And  Compatibility**][version-and-compatibility]
 * [Main  Features][main-features]
 * [Customer  Identity  Management][customer-identity-management]
-* [Registration  As  A  Service  Raas][registration-as-a-service-raas]
-* [Social  Login][social-login]
 * [Administration    Configuration][administration--configuration]
 * [Implementing  The  Gigya  Plugin  In  Your  Site][implementing-the-gigya-plugin-in-your-site]
 * [Installing  The  Gigya  Plugin  For  Wordpress][installing-the-gigya-plugin-for-wordpress]
