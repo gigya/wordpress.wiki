@@ -86,4 +86,3 @@
 [a-all-sites-share-the-same-base-domain]:https://github.com/gigya/wordpress/wiki#a-all-sites-share-the-same-base-domain
 [b-each-site-has-a-separate-domain]:https://github.com/gigya/wordpress/wiki#b-each-site-has-a-separate-domain
 [troubleshooting]:https://github.com/gigya/wordpress/wiki#troubleshooting
-[general]:https://github.com/gigya/wordpress/wiki#general
