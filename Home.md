@@ -1,4 +1,4 @@
-# **WordPress GConnector for Gigya Integration**
+# **WordPress GConnector for SAP Customer Data Cloud Integration**
 
 
 # Overview
