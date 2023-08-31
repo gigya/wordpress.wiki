@@ -512,7 +512,7 @@ The following sample demonstrates using the gigya_on_tag_user_deletion to add a 
 
 > **Note:** 
 > 
-> The below section is relevant to widget ver. 6 and below. For newer versions, these widgets were deprecated. 
+> The below section is relevant to plugin ver. 6 and below. For newer versions, these widgets were deprecated. 
 
 SAP Customer Data Cloud provides the following widgets for your site:  
 * RaaS or Login (depending on the choice made in the User Management Settings).
