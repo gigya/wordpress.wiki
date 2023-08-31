@@ -605,7 +605,6 @@ Note also that when adding a new sub-site, the Gigya plugin settings are copied 
 In both of these configurations, the user database is shared between sites in the multi-site installation. If you want to use one of the available WordPress plugins to help you keep separate user lists for your sites, be advised that this capability has not been tested for use with Gigya, and the users may not be synchronized perfectly with the Gigya database.  
   
 # Troubleshooting
-## General
 * The server clock must be set to GMT+0, otherwise errors and unexpected behaviors may occur. We recommend using NTP daemon to ensure that the server time is accurate.  
 * Gigya screen-sets must entirely replace any login, registration, etc., screen provided by the CMS. The CMS registration, login and edit profile screens should not be rendered at all. Otherwise, the Gigya screen is placed inside the CMS screen and both will behave unexpectedly.   
 * After changing the value of the application key, you must re-enter the application secret.  
