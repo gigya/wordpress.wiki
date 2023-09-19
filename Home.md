@@ -64,7 +64,7 @@ Follow the installation steps below:
 1. Download the SAP Customer Data Cloud Plugin for WordPress here on our Github: [https://github.com/gigya/wordpress](https://help.sap.com/docs/link-disclaimer?site=https%3A%2F%2Fgithub.com%2Fgigya%2Fwordpress).  
 2. Access your site’s server through an FTP application and upload (copy) the plugin's unzipped folder to the **/wp-content/plugins** folder.  
 3. In your WordPress Administration Panel, click **Plugins** in the main menu.  
-You should see your new plugin listed:  <img src="https://dev.gigyademo.com/images/github/Drupal/Wordpress%20plugins.png" />  
+You should see your new plugin listed:  <img src=(https://dev.gigyademo.com/images/github/Drupal/Wordpress%20plugins.png) />  
   
     > **Note**: 
     > 
