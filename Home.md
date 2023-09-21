@@ -84,9 +84,9 @@ If you edit WordPress permissions or create your own user roles (using one of th
 * **edit_gigya_secret** – gives access to the SAP Customer Data Cloud Secret Key  
   
 ## Installing the User Deletion Module
-1. Download the **Gigya - User Deletion** plugin from here: [Gigya Developer Downloads](https://downloads.gigya.com/list#).  
+1. Download the **SAP Customer Data Cloud - User Deletion** plugin from here: [Gigya Developer Downloads](https://downloads.gigya.com/list#).  
 2. Unpack and upload the folder to the the **/wp-content/plugins/** directory on your website.  
-3. Go to the Plugins tab in the WordPress administration panel, find the **Gigya - User Deletion** plugin and click **Activate**.  
+3. Go to the Plugins tab in the WordPress administration panel, find the **SAP Customer Data Cloud - User Deletion** plugin and click **Activate**.  
 4. For configuration instructions, see below.  
   
 # UID-Based Sync
