@@ -349,7 +349,7 @@ To configure the length of the users' sessions:
 * Sliding: correlates to setting the sessionExpiration parameter to -1. Define the session duration in the next field.   
 * Fixed: The duration of the session equals to the defined session duration. Once that time has passed, the user is logged out.  
 * Valid forever: correlates to setting the sessionExpiration parameter to -2.  
-Until browser closes: correlates to setting the sessionExpiration parameter to 0.  
+* Until browser closes: correlates to setting the sessionExpiration parameter to 0.  
   
 3. If you defined a fix or a sliding duration, specify the Duration (in seconds).  
 4. Save changes.  
