@@ -153,12 +153,12 @@ For example, the following use of JSON sets values for the [Global Conf](https:/
 ## User Management Settings
 The settings in this section configure the user registration and management (RaaS and Login) widgets.  
   
-There are three basic options, and the settings displayed vary depending on the option you select:  
+There are three basic options under **User Management**, and the settings displayed vary depending on the option you select:  
 - **WordPress only** – This (default) option disables SAP Customer Data Cloud 's login and user management. The Widgets remain available.
 - **WordPress + Social Login** – This option enables SAP Customer Data Cloud's social login, allowing users to login to your site using their social networks and enabling the Login widget. User management is handled by WordPress.
 - **Registration-as-a-Service** – This option enables both SAP Customer Data Cloud's social login and user management, giving you extended data and control over your site users and enabling the RaaS widget.  
   
-    <img src="https://dev.gigyademo.com/images/github/wordpress/Registration as a service.jpg" />  
+    <img src="https://dev.gigyademo.com/images/github/Drupal/Wordpress user management.png" />  
   
 ## WordPress + Social Login
 If you choose to enable SAP Customer Data Cloud's social login without SAP Customer Data Cloud's registration-as-a-service, the following User Management Settings are displayed:  
