@@ -525,6 +525,7 @@ Important Notes:
 To add a widget:  
 * Select Appearance and then click on Widgets. Users who choose RaaS (Registration-as-a-Service) in the User Management Settings will see a SAP Customer Data Cloud RaaS widget, users who choose Social Login will see a SAP Customer Data Cloud Login widget.  
 <img src="https://dev.gigyademo.com/images/github/wordpress/Select Appearance and then click on Widgets..jpg" />  
+
 * Click on the Widget you want to add: SAP Customer Data Cloud comments, SAP Customer Data Cloud Gamification, SAP Customer Data Cloud Reactions or SAP Customer Data Cloud Share.  
 * Select a location: Primary sidebar, Content sidebar, or Footer widget area and then click the "Add Widget" button.  
     
