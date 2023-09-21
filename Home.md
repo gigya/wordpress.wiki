@@ -188,7 +188,7 @@ Enabling Social Login activates the **Login widget**. You do not have to use the
 
 For more information on the SAP Customer Data Cloud Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method. 
    
-<img src="https://developers.gigya.com/download/attachments/8557977/wordpress-socialogin-page.jpg?version=1&modificationDate=1431458786000&api=v2&effects=border-simple,blur-border" />  
+<img src="(https://developers.gigya.com/download/attachments/8557977/wordpress-socialogin-page.jpg?version=1&modificationDate=1431458786000&api=v2&effects=border-simple,blur-border)" />  
   
 <i>The SAP Customer Data Cloud plugin uses version 2 of both the socialize.showLoginUI and the socialize.showAddConnectionsUI APIs.</i>
   
