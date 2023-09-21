@@ -109,7 +109,7 @@ After the SAP Customer Data Cloud WordPress plugin has been installed, both the 
   
 Under **SAP Customer Data Cloud** you will find the following tabs, which configure global SAP Customer Data Cloud settings, such as which social networks to use:  
 - **Global Settings:** Global Settings are general settings affecting all the widgets.  
-- **User Management Settings:** Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
+- **User Management:** Enable and configure the Registration-as-a-Service (RaaS) or Social Login widgets.  
   
 Widgets are added from the **Appearance** option in the **WordPress Admin Panel**. Additional options, such as the widget's title in your site, are set when adding the widget. For instructions on adding widgets, see [Attaching SAP Customer Data Cloud's WordPress Widgets](#Attaching-SAP Customer Data Cloud's-WordPress-Widgets).
   
@@ -119,7 +119,7 @@ If you wish to extend or override the SAP Customer Data Cloud functionality usin
 ## Global Settings
 The settings in this section define basic configurations of the SAP Customer Data Cloud integration on your WordPress site.  
   
-<img src="https://dev.gigyademo.com/images/github/wordpress/the settings in this image define.png" />  
+<img src="https://dev.gigyademo.com/images/github/Drupal/https://dev.gigyademo.com/images/github/Drupal/Wordpress%20global%20settings.png" />  
   
 | Field | Default | Description |
 | ----- | ------- | ----------- |
