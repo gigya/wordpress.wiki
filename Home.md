@@ -342,7 +342,7 @@ Before you configure the session, we highly recommend that you familiarize yours
   
 To configure the length of the users' sessions:  
 1. In the connector configuration menu, select Session Management. 
-<img src="https://dev.gigyademo.com/images/github/wordpress/In the connector configuration menu, select Session Management..png /">  
+<img src="https://dev.gigyademo.com/images/github/wordpress/In the connector configuration menu, select Session Management..png">  
   
 2. Choose the sessionType:  
   
