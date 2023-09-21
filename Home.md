@@ -257,7 +257,7 @@ The connector supports saving data from SAP Customer Data Cloud fields to WordPr
 * profile.firstName
 * profile.lastName  
   
-<img src="https://dev.gigyademo.com/images/github/wordpress/" />  
+<img src="(https://dev.gigyademo.com/images/github/wordpress/" >  
   
 To add field mapping definitions of your own, paste a JSON-like text into the Full field mapping box, according to the following format:  
   
