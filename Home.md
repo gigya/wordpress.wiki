@@ -342,11 +342,11 @@ Before you configure the session, we highly recommend that you familiarize yours
   
 To configure the length of the users' sessions:  
 1. In the connector configuration menu, select Session Management. 
-<img src=""https://dev.gigyademo.com/images/github/wordpress/In the connector configuration menu, select Session Management..png /">  
+<img src="https://dev.gigyademo.com/images/github/wordpress/In the connector configuration menu, select Session Management..png /">  
   
 2. Choose the sessionType:  
   
-  <img src="https://dev.gigyademo.com/images/github/wordpress/Choose the sessionType.png />  
+  <img src="https://dev.gigyademo.com/images/github/wordpress/Choose the sessionType.png />"  
   
 * Sliding: correlates to setting the sessionExpiration parameter to -1. Define the session duration in the next field.   
 * Fixed: The duration of the session equals to the defined session duration. Once that time has passed, the user is logged out.  
