@@ -186,9 +186,7 @@ You may select below which fields to map. As a consequence, when a user register
   
 Enabling Social Login activates the **Login widget**. You do not have to use the widget and can rely on existing WordPress links, which will open the standard WordPress login page with added social network options (see image). You can use the Login widget to customize the sign-in options within your site. See below for an explanation of how to add the Login widget.
 
-For more information on the SAP Customer Data Cloud Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method. 
-   
-<img src="(https://developers.gigya.com/download/attachments/8557977/wordpress-socialogin-page.jpg?version=1&modificationDate=1431458786000&api=v2&effects=border-simple,blur-border)" />  
+For more information on the SAP Customer Data Cloud Login plugin, you can refer to the Login plugin page and to the socialize.showLoginUI API method. See [help.sap.com](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD) 
   
 <i>The SAP Customer Data Cloud plugin uses version 2 of both the socialize.showLoginUI and the socialize.showAddConnectionsUI APIs.</i>
   
