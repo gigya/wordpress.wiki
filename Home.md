@@ -190,7 +190,7 @@ For more information on the SAP Customer Data Cloud Login plugin, you can refer 
   
 <i>The SAP Customer Data Cloud plugin uses version 2 of both the socialize.showLoginUI and the socialize.showAddConnectionsUI APIs.</i>
   
-### Mapping SAP Customer Data Cloud User Fields to WordPress Fields:
+### Mapping SAP Customer Data Cloud User Fields to WordPress Fields
 SAP Customer Data Cloud plugin supports pushing data from SAP Customer Data Cloud User fields into WordPress user fields. You can configure which fields to map. As a consequence, when a user registers the data will be copied from the SAP Customer Data Cloud fields to the corresponding mapped WordPress fields. Currently we support, through the Admin panel, mapping to the following out-of-the-box WordPress fields:  
 * First Name
 * Last Name
