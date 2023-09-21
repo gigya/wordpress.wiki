@@ -119,7 +119,7 @@ If you wish to extend or override the SAP Customer Data Cloud functionality usin
 ## Global Settings
 The settings in this section define basic configurations of the SAP Customer Data Cloud integration on your WordPress site.  
   
-<img src="https://dev.gigyademo.com/images/github/Drupal/https://dev.gigyademo.com/images/github/Drupal/Wordpress%20global%20settings.png" />  
+<img src="https://dev.gigyademo.com/images/github/Drupal/Wordpress%20global%20settings.png" />  
   
 | Field | Default | Description |
 | ----- | ------- | ----------- |
