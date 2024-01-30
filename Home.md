@@ -460,7 +460,7 @@ Note that the scheduler that is part of the user deletion configurations uses th
   
 **D. Configure the User Deletion Module**  
   1. Open the user deletion settings.  
-  <img src="https://dev.gigyademo.com/images/github/wordpress/Open the user deletion settings..png />  
+  <img src="https://dev.gigyademo.com/images/github/wordpress/Open the user deletion settings..png"/>  
   
   2. Select the action: whether to delete the users from the WordPress database (Full user deletion), or to flag them as having been deleted from the SAP Customer Data Cloud database (Tag deleted user). Note that the module includes two hooks, one for each 'deletion' type. For an explanation of the hooks, see below.  
   3. If you are using the WordPress cron job, set the frequency (in seconds) for running the job. This setting will work only if the WordPress cron is enabled (i.e. DISABLE_WP_CRON is not set to true in wp-config.php) (see Schedule the Deletion Task above).  
