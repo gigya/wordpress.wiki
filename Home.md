@@ -35,7 +35,7 @@ Implementation of the SAP Customer Data Cloud plugin follows three stages:
 
 - **SAP Customer Data Cloud Plugin and Widget Configuration** - The plugin requires some basic configuration. Some widgets need to be enabled before you can use them.  
   
-- **Adding the SAP Customer Data Cloud Widgets** - As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may use [SAP Customer Data Cloud WordPress Shortcodes](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?) for embedding SAP Customer Data Cloud widgets in your site with greater degree of flexibility.  
+- **Adding the SAP Customer Data Cloud Widgets** - As a final step, you may choose which widgets to add and where you want them in your site. Alternatively, you may use [SAP Customer Data Cloud WordPress Shortcodes](https://github.com/gigya/wordpress/wiki#using-sap-customer-data-clouds-wordpress-shortcodes) for embedding SAP Customer Data Cloud widgets in your site with greater degree of flexibility.  
   
 For compatibility with multi-site WordPress installations, see [Using the SAP Customer Data Cloud Plugin in Multi-Site Installations](https://help.sap.com/docs/SAP_CUSTOMER_DATA_CLOUD/8b8d6fffe113457094a17701f63e3d6a/417ff4d370b21014bbc5a10ce4041860.html?).  
   
