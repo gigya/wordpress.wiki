@@ -327,7 +327,9 @@ To access the WordPress dashboard after activating SAP Customer Data Cloud's Raa
 
 **Out of Sync Users** – Press the **Generate Report** button to create a set of .csv reports that will show you the extent of synchronization between users between SAP Customer Data Cloud and WordPress. The reports are: WordPress but no SAP Customer Data Cloud, SAP Customer Data Cloud but not WordPress, WordPress/SAP Customer Data Cloud non-matching UIDs. The check is run on a sample of up to 10,000 random users. The results provide a simpling, based on which you can gauge the extent of synchronization between the systems, and optionally consider whether to modify your settings to improve it.   
 
-**Login Verification Mode** – Select whether to sync users with WordPress based on UID (recommended option) or based on both UID and email. 
+**Login Verification Mode** – Select whether to sync users with WordPress based on UID (recommended option) or based on both UID and email.
+> [!IMPORTANT]
+> Verification based on both UID and email requires email verification (`verifyEmail`) to be enabled, and `allowUnverifiedLogin` to be disabled, on the Customer Data Cloud side. Failing to set these policies could expose the site to a critical vulnerability.
   
 ## Session Management
 Installations that implement RaaS can set up session management between SAP Customer Data Cloud and WordPress.  
