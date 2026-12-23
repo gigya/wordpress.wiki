@@ -12,7 +12,7 @@ SAP Customer Data Cloud's WordPress GConnector is compatible with:
 
 To view the version of your SAP Customer Data Cloud WordPress plugin, go to the WordPress Admin Panel and select **Customer Data Cloud > Global Settings**.  
 
-View update details on the latest and earlier versions in our [Release page](https://github.com/gigya/wordpress/releases).
+View update details on the latest and earlier versions in our [release page](https://github.com/gigya/wordpress/releases).
 
 # Main Features
 ## Customer Identity Management  
